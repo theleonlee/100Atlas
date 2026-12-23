@@ -1,0 +1,2698 @@
+[
+  {
+    "id": "jc001",
+    "official_no": 1,
+    "type": "japan100castles",
+    "name": "根室半島堡壘遺跡群",
+    "name_en": "Nemuro Peninsula Chashi Sites",
+    "city": "北海道",
+    "region": "北海道",
+    "lat": 43.388689,
+    "lng": 145.782501,
+    "name_original": "根室半島查西跡群",
+    "name_zh": "根室半島堡壘遺跡群",
+    "name_jp": "根室半島チャシ跡群",
+    "name_aliases": [
+      "根室半島查西跡群"
+    ],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "editorial_translation",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18",
+    "display_name": "根室堡壘群"
+  },
+  {
+    "id": "jc002",
+    "official_no": 2,
+    "type": "japan100castles",
+    "name": "五稜郭",
+    "name_en": "Goryōkaku",
+    "city": "北海道",
+    "region": "北海道",
+    "lat": 41.796944,
+    "lng": 140.756944,
+    "name_original": "五稜郭",
+    "name_zh": "五稜郭",
+    "name_jp": "五稜郭",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "亀田御役所土塁",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "龜田御役所土塁"
+      },
+      {
+        "name_jp": "柳野城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "柳野城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc003",
+    "official_no": 3,
+    "type": "japan100castles",
+    "name": "松前城",
+    "name_en": "Matsumae Castle",
+    "city": "北海道",
+    "region": "北海道",
+    "lat": 41.429833,
+    "lng": 140.108389,
+    "name_original": "松前城",
+    "name_zh": "松前城",
+    "name_jp": "松前城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc004",
+    "official_no": 4,
+    "type": "japan100castles",
+    "name": "弘前城",
+    "name_en": "Hirosaki Castle",
+    "city": "青森縣",
+    "region": "東北",
+    "lat": 40.606944,
+    "lng": 140.464444,
+    "name_original": "弘前城",
+    "name_zh": "弘前城",
+    "name_jp": "弘前城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "鷹岡城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "鷹岡城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc005",
+    "official_no": 5,
+    "type": "japan100castles",
+    "name": "根城",
+    "name_en": "Ne Castle",
+    "city": "青森縣",
+    "region": "東北",
+    "lat": 40.506342,
+    "lng": 141.459611,
+    "name_original": "根城",
+    "name_zh": "根城",
+    "name_jp": "根城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc006",
+    "official_no": 6,
+    "type": "japan100castles",
+    "name": "盛岡城",
+    "name_en": "Morioka Castle",
+    "city": "岩手縣",
+    "region": "東北",
+    "lat": 39.699947,
+    "lng": 141.150011,
+    "name_original": "盛岡城",
+    "name_zh": "盛岡城",
+    "name_jp": "盛岡城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "不来方城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "不来方城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc007",
+    "official_no": 7,
+    "type": "japan100castles",
+    "name": "多賀城",
+    "name_en": "Taga Castle",
+    "city": "宮城縣",
+    "region": "東北",
+    "lat": 38.306667,
+    "lng": 140.988333,
+    "name_original": "多賀城",
+    "name_zh": "多賀城",
+    "name_jp": "多賀城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc008",
+    "official_no": 8,
+    "type": "japan100castles",
+    "name": "仙台城",
+    "name_en": "Sendai Castle /Aoba Castle",
+    "city": "宮城縣",
+    "region": "東北",
+    "lat": 38.252478,
+    "lng": 140.856156,
+    "name_original": "仙台城",
+    "name_zh": "仙台城",
+    "name_jp": "仙台城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "青葉城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "青葉城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc009",
+    "official_no": 9,
+    "type": "japan100castles",
+    "name": "久保田城",
+    "name_en": "Kubota Castle",
+    "city": "秋田縣",
+    "region": "東北",
+    "lat": 39.723481,
+    "lng": 140.123242,
+    "name_original": "久保田城",
+    "name_zh": "久保田城",
+    "name_jp": "久保田城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "矢留城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "矢留城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc010",
+    "official_no": 10,
+    "type": "japan100castles",
+    "name": "山形城",
+    "name_en": "Yamagata Castle",
+    "city": "山形縣",
+    "region": "東北",
+    "lat": 38.253567,
+    "lng": 140.329044,
+    "name_original": "山形城",
+    "name_zh": "山形城",
+    "name_jp": "山形城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "霞ヶ城",
+        "source_url": "https://jokaku.jp/business/great-castles/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc011",
+    "official_no": 11,
+    "type": "japan100castles",
+    "name": "二本松城",
+    "name_en": "Nihonmatsu Castle / Kasumigajō",
+    "city": "福島縣",
+    "region": "東北",
+    "lat": 37.599642,
+    "lng": 140.427986,
+    "name_original": "二本松城",
+    "name_zh": "二本松城",
+    "name_jp": "二本松城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "霞ヶ城",
+        "source_url": "https://jokaku.jp/business/great-castles/"
+      },
+      {
+        "name_jp": "霧ヶ城",
+        "source_url": "https://jokaku.jp/business/great-castles/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc012",
+    "official_no": 12,
+    "type": "japan100castles",
+    "name": "會津若松城",
+    "name_en": "Aizuwakamatsu Castle / Tsurugajō",
+    "city": "福島縣",
+    "region": "東北",
+    "lat": 37.487778,
+    "lng": 139.929722,
+    "name_original": "會津若松城",
+    "name_zh": "會津若松城",
+    "name_jp": "会津若松城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "鶴ヶ城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "鶴城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc013",
+    "official_no": 13,
+    "type": "japan100castles",
+    "name": "白河小峰城",
+    "name_en": "Shirakawa Komine Castle",
+    "city": "福島縣",
+    "region": "東北",
+    "lat": 37.132624,
+    "lng": 140.213583,
+    "name_original": "白河小峰城",
+    "name_zh": "白河小峰城",
+    "name_jp": "白河小峰城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "小峰城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "小峰城"
+      },
+      {
+        "name_jp": "白河城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "白河城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc014",
+    "official_no": 14,
+    "type": "japan100castles",
+    "name": "水戶城",
+    "name_en": "Mito Castle",
+    "city": "茨城縣",
+    "region": "關東・甲信越",
+    "lat": 36.3728,
+    "lng": 140.4783,
+    "name_original": "水戶城",
+    "name_zh": "水戶城",
+    "name_jp": "水戸城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "馬場城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "馬場城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc015",
+    "official_no": 15,
+    "type": "japan100castles",
+    "name": "足利氏館",
+    "name_en": "Ashikaga Residence",
+    "city": "栃木縣",
+    "region": "關東・甲信越",
+    "lat": 36.337528,
+    "lng": 139.45225,
+    "name_original": "足利氏館",
+    "name_zh": "足利氏館",
+    "name_jp": "足利氏館",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc016",
+    "official_no": 16,
+    "type": "japan100castles",
+    "name": "箕輪城",
+    "name_en": "Minowa Castle",
+    "city": "群馬縣",
+    "region": "關東・甲信越",
+    "lat": 36.40495,
+    "lng": 138.950958,
+    "name_original": "箕輪城",
+    "name_zh": "箕輪城",
+    "name_jp": "箕輪城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc017",
+    "official_no": 17,
+    "type": "japan100castles",
+    "name": "金山城",
+    "name_en": "Kanayama Castle",
+    "city": "群馬縣",
+    "region": "關東・甲信越",
+    "lat": 36.3178,
+    "lng": 139.377475,
+    "name_original": "金山城",
+    "name_zh": "金山城",
+    "name_jp": "金山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc018",
+    "official_no": 18,
+    "type": "japan100castles",
+    "name": "鉢形城",
+    "name_en": "Hachigata Castle",
+    "city": "埼玉縣",
+    "region": "關東・甲信越",
+    "lat": 36.109733,
+    "lng": 139.195983,
+    "name_original": "鉢形城",
+    "name_zh": "鉢形城",
+    "name_jp": "鉢形城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc019",
+    "official_no": 19,
+    "type": "japan100castles",
+    "name": "川越城",
+    "name_en": "Kawagoe Castle",
+    "city": "埼玉縣",
+    "region": "關東・甲信越",
+    "lat": 35.924514,
+    "lng": 139.491503,
+    "name_original": "川越城",
+    "name_zh": "川越城",
+    "name_jp": "川越城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "初雁城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "初雁城"
+      },
+      {
+        "name_jp": "霧隠城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "霧隠城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc020",
+    "official_no": 20,
+    "type": "japan100castles",
+    "name": "佐倉城",
+    "name_en": "Sakura Castle",
+    "city": "千葉縣",
+    "region": "關東・甲信越",
+    "lat": 35.722,
+    "lng": 140.2167,
+    "name_original": "佐倉城",
+    "name_zh": "佐倉城",
+    "name_jp": "佐倉城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "鹿島城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "鹿島城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc021",
+    "official_no": 21,
+    "type": "japan100castles",
+    "name": "江戶城",
+    "name_en": "Edo Castle",
+    "city": "東京都",
+    "region": "關東・甲信越",
+    "lat": 35.688324,
+    "lng": 139.754389,
+    "name_original": "江戶城",
+    "name_zh": "江戶城",
+    "name_jp": "江戸城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "千代田城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "千代田城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc022",
+    "official_no": 22,
+    "type": "japan100castles",
+    "name": "八王子城",
+    "name_en": "Hachiōji Castle",
+    "city": "東京都",
+    "region": "關東・甲信越",
+    "lat": 35.652933,
+    "lng": 139.252114,
+    "name_original": "八王子城",
+    "name_zh": "八王子城",
+    "name_jp": "八王子城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc023",
+    "official_no": 23,
+    "type": "japan100castles",
+    "name": "小田原城",
+    "name_en": "Odawara Castle",
+    "city": "神奈川縣",
+    "region": "關東・甲信越",
+    "lat": 35.250833,
+    "lng": 139.153611,
+    "name_original": "小田原城",
+    "name_zh": "小田原城",
+    "name_jp": "小田原城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc024",
+    "official_no": 24,
+    "type": "japan100castles",
+    "name": "武田氏館",
+    "name_en": "Takedashi Residence",
+    "city": "山梨縣",
+    "region": "關東・甲信越",
+    "lat": 35.686667,
+    "lng": 138.5775,
+    "name_original": "武田氏館",
+    "name_zh": "武田氏館",
+    "name_jp": "武田氏館",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "躑躅ヶ崎館",
+        "source_url": "https://jokaku.jp/business/great-castles/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc025",
+    "official_no": 25,
+    "type": "japan100castles",
+    "name": "甲府城",
+    "name_en": "Kōfu Castle",
+    "city": "山梨縣",
+    "region": "關東・甲信越",
+    "lat": 35.665289,
+    "lng": 138.571339,
+    "name_original": "甲府城",
+    "name_zh": "甲府城",
+    "name_jp": "甲府城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "甲斐府中城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "甲斐府中城"
+      },
+      {
+        "name_jp": "一条小山城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "一條小山城"
+      },
+      {
+        "name_jp": "府中城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "府中城"
+      },
+      {
+        "name_jp": "舞鶴城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "舞鶴城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc026",
+    "official_no": 26,
+    "type": "japan100castles",
+    "name": "松代城",
+    "name_en": "Matsushiro Castle",
+    "city": "長野縣",
+    "region": "關東・甲信越",
+    "lat": 36.566,
+    "lng": 138.196,
+    "name_original": "松代城",
+    "name_zh": "松代城",
+    "name_jp": "松代城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "海津城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "海津城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc027",
+    "official_no": 27,
+    "type": "japan100castles",
+    "name": "上田城",
+    "name_en": "Ueda Castle",
+    "city": "長野縣",
+    "region": "關東・甲信越",
+    "lat": 36.40413,
+    "lng": 138.24427,
+    "name_original": "上田城",
+    "name_zh": "上田城",
+    "name_jp": "上田城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "尼ヶ淵城",
+        "source_url": "https://jokaku.jp/business/great-castles/"
+      },
+      {
+        "name_jp": "伊勢崎城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "伊勢崎城"
+      },
+      {
+        "name_jp": "松尾城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "松尾城"
+      },
+      {
+        "name_jp": "真田城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "真田城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc028",
+    "official_no": 28,
+    "type": "japan100castles",
+    "name": "小諸城",
+    "name_en": "Komoro Castle",
+    "city": "長野縣",
+    "region": "關東・甲信越",
+    "lat": 36.327336,
+    "lng": 138.417247,
+    "name_original": "小諸城",
+    "name_zh": "小諸城",
+    "name_jp": "小諸城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "酔月城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "酔月城"
+      },
+      {
+        "name_jp": "白鶴城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "白鶴城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc029",
+    "official_no": 29,
+    "type": "japan100castles",
+    "name": "松本城",
+    "name_en": "Matsumoto Castle",
+    "city": "長野縣",
+    "region": "關東・甲信越",
+    "lat": 36.238889,
+    "lng": 137.969167,
+    "name_original": "松本城",
+    "name_zh": "松本城",
+    "name_jp": "松本城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "深志城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "深志城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc030",
+    "official_no": 30,
+    "type": "japan100castles",
+    "name": "高遠城",
+    "name_en": "Takatō Castle",
+    "city": "長野縣",
+    "region": "關東・甲信越",
+    "lat": 35.8332,
+    "lng": 138.0625,
+    "name_original": "高遠城",
+    "name_zh": "高遠城",
+    "name_jp": "高遠城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "兜城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "兜城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc031",
+    "official_no": 31,
+    "type": "japan100castles",
+    "name": "新發田城",
+    "name_en": "Shibata Castle",
+    "city": "新潟縣",
+    "region": "關東・甲信越",
+    "lat": 37.955467,
+    "lng": 139.325408,
+    "name_original": "新發田城",
+    "name_zh": "新發田城",
+    "name_jp": "新発田城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "菖蒲城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "菖蒲城"
+      },
+      {
+        "name_jp": "舟形城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "舟形城"
+      },
+      {
+        "name_jp": "狐尾曳ノ城",
+        "source_url": "https://jokaku.jp/business/great-castles/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc032",
+    "official_no": 32,
+    "type": "japan100castles",
+    "name": "春日山城",
+    "name_en": "Kasugayama Castle",
+    "city": "新潟縣",
+    "region": "關東・甲信越",
+    "lat": 37.147108,
+    "lng": 138.205597,
+    "name_original": "春日山城",
+    "name_zh": "春日山城",
+    "name_jp": "春日山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc033",
+    "official_no": 33,
+    "type": "japan100castles",
+    "name": "高岡城",
+    "name_en": "Takaoka Castle",
+    "city": "富山縣",
+    "region": "北陸・東海",
+    "lat": 36.7492,
+    "lng": 137.0206,
+    "name_original": "高岡城",
+    "name_zh": "高岡城",
+    "name_jp": "高岡城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc034",
+    "official_no": 34,
+    "type": "japan100castles",
+    "name": "七尾城",
+    "name_en": "Nanao Castle",
+    "city": "石川縣",
+    "region": "北陸・東海",
+    "lat": 37.0089,
+    "lng": 136.9841,
+    "name_original": "七尾城",
+    "name_zh": "七尾城",
+    "name_jp": "七尾城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc035",
+    "official_no": 35,
+    "type": "japan100castles",
+    "name": "金澤城",
+    "name_en": "Kanazawa Castle",
+    "city": "石川縣",
+    "region": "北陸・東海",
+    "lat": 36.56568,
+    "lng": 136.659599,
+    "name_original": "金澤城",
+    "name_zh": "金澤城",
+    "name_jp": "金沢城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc036",
+    "official_no": 36,
+    "type": "japan100castles",
+    "name": "丸岡城",
+    "name_en": "Maruoka Castle",
+    "city": "福井縣",
+    "region": "北陸・東海",
+    "lat": 36.152347,
+    "lng": 136.272097,
+    "name_original": "丸岡城",
+    "name_zh": "丸岡城",
+    "name_jp": "丸岡城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "霞ヶ城",
+        "source_url": "https://jokaku.jp/business/great-castles/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc037",
+    "official_no": 37,
+    "type": "japan100castles",
+    "name": "一乘谷城",
+    "name_en": "Ichijōdani Castle",
+    "city": "福井縣",
+    "region": "北陸・東海",
+    "lat": 35.999474,
+    "lng": 136.29557,
+    "name_original": "一乘谷城",
+    "name_zh": "一乘谷城",
+    "name_jp": "一乗谷城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc038",
+    "official_no": 38,
+    "type": "japan100castles",
+    "name": "岩村城",
+    "name_en": "Iwamura Castle",
+    "city": "岐阜縣",
+    "region": "北陸・東海",
+    "lat": 35.36,
+    "lng": 137.451111,
+    "name_original": "岩村城",
+    "name_zh": "岩村城",
+    "name_jp": "岩村城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "霧ヶ城",
+        "source_url": "https://jokaku.jp/business/great-castles/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc039",
+    "official_no": 39,
+    "type": "japan100castles",
+    "name": "岐阜城",
+    "name_en": "Gifu Castle",
+    "city": "岐阜縣",
+    "region": "北陸・東海",
+    "lat": 35.433889,
+    "lng": 136.782222,
+    "name_original": "岐阜城",
+    "name_zh": "岐阜城",
+    "name_jp": "岐阜城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "稲葉山城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "稲葉山城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc040",
+    "official_no": 40,
+    "type": "japan100castles",
+    "name": "山中城",
+    "name_en": "Yamanaka Castle",
+    "city": "靜岡縣",
+    "region": "北陸・東海",
+    "lat": 35.156397,
+    "lng": 138.992419,
+    "name_original": "山中城",
+    "name_zh": "山中城",
+    "name_jp": "山中城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc041",
+    "official_no": 41,
+    "type": "japan100castles",
+    "name": "駿府城",
+    "name_en": "Sunpu Castle",
+    "city": "靜岡縣",
+    "region": "北陸・東海",
+    "lat": 34.979444,
+    "lng": 138.383611,
+    "name_original": "駿府城",
+    "name_zh": "駿府城",
+    "name_jp": "駿府城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc042",
+    "official_no": 42,
+    "type": "japan100castles",
+    "name": "掛川城",
+    "name_en": "Kakegawa Castle",
+    "city": "靜岡縣",
+    "region": "北陸・東海",
+    "lat": 34.775417,
+    "lng": 138.014733,
+    "name_original": "掛川城",
+    "name_zh": "掛川城",
+    "name_jp": "掛川城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "雲霧城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "雲霧城"
+      },
+      {
+        "name_jp": "松尾城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "松尾城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc043",
+    "official_no": 43,
+    "type": "japan100castles",
+    "name": "犬山城",
+    "name_en": "Inuyama Castle",
+    "city": "愛知縣",
+    "region": "北陸・東海",
+    "lat": 35.388333,
+    "lng": 136.939167,
+    "name_original": "犬山城",
+    "name_zh": "犬山城",
+    "name_jp": "犬山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "白帝城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "白帝城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc044",
+    "official_no": 44,
+    "type": "japan100castles",
+    "name": "名古屋城",
+    "name_en": "Nagoya Castle",
+    "city": "愛知縣",
+    "region": "北陸・東海",
+    "lat": 35.185556,
+    "lng": 136.898611,
+    "name_original": "名古屋城",
+    "name_zh": "名古屋城",
+    "name_jp": "名古屋城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "蓬左城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "蓬左城"
+      },
+      {
+        "name_jp": "楊柳城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "楊柳城"
+      },
+      {
+        "name_jp": "柳が城",
+        "source_url": "https://jokaku.jp/business/great-castles/"
+      },
+      {
+        "name_jp": "亀尾城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "龜尾城"
+      },
+      {
+        "name_jp": "鶴が城",
+        "source_url": "https://jokaku.jp/business/great-castles/"
+      },
+      {
+        "name_jp": "金城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "金城"
+      },
+      {
+        "name_jp": "金鱗城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "金鱗城"
+      },
+      {
+        "name_jp": "金鯱城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "金鯱城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc045",
+    "official_no": 45,
+    "type": "japan100castles",
+    "name": "岡崎城",
+    "name_en": "Okazaki Castle",
+    "city": "愛知縣",
+    "region": "北陸・東海",
+    "lat": 34.956389,
+    "lng": 137.158889,
+    "name_original": "岡崎城",
+    "name_zh": "岡崎城",
+    "name_jp": "岡崎城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "竜城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "龍城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc046",
+    "official_no": 46,
+    "type": "japan100castles",
+    "name": "長篠城",
+    "name_en": "Nagashino Castle",
+    "city": "愛知縣",
+    "region": "北陸・東海",
+    "lat": 34.922817,
+    "lng": 137.559847,
+    "name_original": "長篠城",
+    "name_zh": "長篠城",
+    "name_jp": "長篠城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc047",
+    "official_no": 47,
+    "type": "japan100castles",
+    "name": "伊賀上野城",
+    "name_en": "Iga Ueno Castle",
+    "city": "三重縣",
+    "region": "北陸・東海",
+    "lat": 34.770091,
+    "lng": 136.127194,
+    "name_original": "伊賀上野城",
+    "name_zh": "伊賀上野城",
+    "name_jp": "伊賀上野城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "白鳳城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "白鳳城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc048",
+    "official_no": 48,
+    "type": "japan100castles",
+    "name": "松阪城",
+    "name_en": "Matsusaka Castle",
+    "city": "三重縣",
+    "region": "北陸・東海",
+    "lat": 34.575833,
+    "lng": 136.525833,
+    "name_original": "松阪城",
+    "name_zh": "松阪城",
+    "name_jp": "松阪城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc049",
+    "official_no": 49,
+    "type": "japan100castles",
+    "name": "小谷城",
+    "name_en": "Odani Castle",
+    "city": "滋賀縣",
+    "region": "近畿",
+    "lat": 35.459284,
+    "lng": 136.277,
+    "name_original": "小谷城",
+    "name_zh": "小谷城",
+    "name_jp": "小谷城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc050",
+    "official_no": 50,
+    "type": "japan100castles",
+    "name": "彥根城",
+    "name_en": "Hikone Castle",
+    "city": "滋賀縣",
+    "region": "近畿",
+    "lat": 35.276389,
+    "lng": 136.251667,
+    "name_original": "彥根城",
+    "name_zh": "彥根城",
+    "name_jp": "彦根城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "金亀城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "金龜城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc051",
+    "official_no": 51,
+    "type": "japan100castles",
+    "name": "安土城",
+    "name_en": "Azuchi Castle",
+    "city": "滋賀縣",
+    "region": "近畿",
+    "lat": 35.156022,
+    "lng": 136.139361,
+    "name_original": "安土城",
+    "name_zh": "安土城",
+    "name_jp": "安土城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc052",
+    "official_no": 52,
+    "type": "japan100castles",
+    "name": "觀音寺城",
+    "name_en": "Kannonji Castle",
+    "city": "滋賀縣",
+    "region": "近畿",
+    "lat": 35.146027,
+    "lng": 136.157778,
+    "name_original": "觀音寺城",
+    "name_zh": "觀音寺城",
+    "name_jp": "観音寺城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "佐々木城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "佐々木城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc053",
+    "official_no": 53,
+    "type": "japan100castles",
+    "name": "二條城",
+    "name_en": "Nijō Castle",
+    "city": "京都府",
+    "region": "近畿",
+    "lat": 35.014167,
+    "lng": 135.7475,
+    "name_original": "二條城",
+    "name_zh": "二條城",
+    "name_jp": "二条城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc054",
+    "official_no": 54,
+    "type": "japan100castles",
+    "name": "大阪城",
+    "name_en": "Osaka Castle",
+    "city": "大阪府",
+    "region": "近畿",
+    "lat": 34.687222,
+    "lng": 135.525833,
+    "name_original": "大阪城",
+    "name_zh": "大阪城",
+    "name_jp": "大阪城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "錦城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "錦城"
+      },
+      {
+        "name_jp": "金城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "金城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc055",
+    "official_no": 55,
+    "type": "japan100castles",
+    "name": "千早城",
+    "name_en": "Chihaya Castle",
+    "city": "大阪府",
+    "region": "近畿",
+    "lat": 34.417225,
+    "lng": 135.651197,
+    "name_original": "千早城",
+    "name_zh": "千早城",
+    "name_jp": "千早城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc056",
+    "official_no": 56,
+    "type": "japan100castles",
+    "name": "竹田城",
+    "name_en": "Takeda Castle",
+    "city": "兵庫縣",
+    "region": "近畿",
+    "lat": 35.3,
+    "lng": 134.828889,
+    "name_original": "竹田城",
+    "name_zh": "竹田城",
+    "name_jp": "竹田城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "虎臥城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "虎臥城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc057",
+    "official_no": 57,
+    "type": "japan100castles",
+    "name": "篠山城",
+    "name_en": "Sasayama Castle",
+    "city": "兵庫縣",
+    "region": "近畿",
+    "lat": 35.072822,
+    "lng": 135.218253,
+    "name_original": "篠山城",
+    "name_zh": "篠山城",
+    "name_jp": "篠山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "桐ヶ城",
+        "source_url": "https://jokaku.jp/business/great-castles/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc058",
+    "official_no": 58,
+    "type": "japan100castles",
+    "name": "明石城",
+    "name_en": "Akashi Castle",
+    "city": "兵庫縣",
+    "region": "近畿",
+    "lat": 34.6525,
+    "lng": 134.991667,
+    "name_original": "明石城",
+    "name_zh": "明石城",
+    "name_jp": "明石城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "喜春城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "喜春城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc059",
+    "official_no": 59,
+    "type": "japan100castles",
+    "name": "姬路城",
+    "name_en": "Himeji Castle",
+    "city": "兵庫縣",
+    "region": "近畿",
+    "lat": 34.839444,
+    "lng": 134.693889,
+    "name_original": "姬路城",
+    "name_zh": "姬路城",
+    "name_jp": "姫路城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "白鷺城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "白鷺城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc060",
+    "official_no": 60,
+    "type": "japan100castles",
+    "name": "赤穗城",
+    "name_en": "Akō Castle",
+    "city": "兵庫縣",
+    "region": "近畿",
+    "lat": 34.745669,
+    "lng": 134.388983,
+    "name_original": "赤穗城",
+    "name_zh": "赤穗城",
+    "name_jp": "赤穂城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "加里屋城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "加里屋城"
+      },
+      {
+        "name_jp": "仮屋城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "仮屋城"
+      },
+      {
+        "name_jp": "苅屋城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "苅屋城"
+      },
+      {
+        "name_jp": "蓼城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "蓼城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc061",
+    "official_no": 61,
+    "type": "japan100castles",
+    "name": "高取城",
+    "name_en": "Takatori Castle",
+    "city": "奈良縣",
+    "region": "近畿",
+    "lat": 34.4294,
+    "lng": 135.8273,
+    "name_original": "高取城",
+    "name_zh": "高取城",
+    "name_jp": "高取城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "芙蓉城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "芙蓉城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc062",
+    "official_no": 62,
+    "type": "japan100castles",
+    "name": "和歌山城",
+    "name_en": "Wakayama Castle",
+    "city": "和歌山縣",
+    "region": "近畿",
+    "lat": 34.227628,
+    "lng": 135.171622,
+    "name_original": "和歌山城",
+    "name_zh": "和歌山城",
+    "name_jp": "和歌山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "竹垣城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "竹垣城"
+      },
+      {
+        "name_jp": "虎伏城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "虎伏城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc063",
+    "official_no": 63,
+    "type": "japan100castles",
+    "name": "鳥取城",
+    "name_en": "Tottori Castle",
+    "city": "鳥取縣",
+    "region": "中國",
+    "lat": 35.507425,
+    "lng": 134.24,
+    "name_original": "鳥取城",
+    "name_zh": "鳥取城",
+    "name_jp": "鳥取城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc064",
+    "official_no": 64,
+    "type": "japan100castles",
+    "name": "松江城",
+    "name_en": "Matsue Castle",
+    "city": "島根縣",
+    "region": "中國",
+    "lat": 35.474977,
+    "lng": 133.050556,
+    "name_original": "松江城",
+    "name_zh": "松江城",
+    "name_jp": "松江城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "千鳥城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "千鳥城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc065",
+    "official_no": 65,
+    "type": "japan100castles",
+    "name": "月山富田城",
+    "name_en": "Gassantoda Castle",
+    "city": "島根縣",
+    "region": "中國",
+    "lat": 35.363611,
+    "lng": 133.182778,
+    "name_original": "月山富田城",
+    "name_zh": "月山富田城",
+    "name_jp": "月山富田城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "月山城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "月山城"
+      },
+      {
+        "name_jp": "富田城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "富田城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc066",
+    "official_no": 66,
+    "type": "japan100castles",
+    "name": "津和野城",
+    "name_en": "Tsuwano Castle",
+    "city": "島根縣",
+    "region": "中國",
+    "lat": 34.460278,
+    "lng": 131.764167,
+    "name_original": "津和野城",
+    "name_zh": "津和野城",
+    "name_jp": "津和野城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "三本松城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "三本松城"
+      },
+      {
+        "name_jp": "蕗城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "蕗城"
+      },
+      {
+        "name_jp": "橐吾城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "橐吾城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc067",
+    "official_no": 67,
+    "type": "japan100castles",
+    "name": "津山城",
+    "name_en": "Tsuyama Castle",
+    "city": "岡山縣",
+    "region": "中國",
+    "lat": 35.062769,
+    "lng": 134.004953,
+    "name_original": "津山城",
+    "name_zh": "津山城",
+    "name_jp": "津山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc068",
+    "official_no": 68,
+    "type": "japan100castles",
+    "name": "備中松山城",
+    "name_en": "Bitchū Matsuyama Castle",
+    "city": "岡山縣",
+    "region": "中國",
+    "lat": 34.809078,
+    "lng": 133.622303,
+    "name_original": "備中松山城",
+    "name_zh": "備中松山城",
+    "name_jp": "備中松山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc069",
+    "official_no": 69,
+    "type": "japan100castles",
+    "name": "鬼之城",
+    "name_en": "Ki Castle",
+    "city": "岡山縣",
+    "region": "中國",
+    "lat": 34.726536,
+    "lng": 133.762914,
+    "name_original": "鬼之城",
+    "name_zh": "鬼之城",
+    "name_jp": "鬼ノ城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "鬼城山",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "鬼城山"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc070",
+    "official_no": 70,
+    "type": "japan100castles",
+    "name": "岡山城",
+    "name_en": "Okayama Castle",
+    "city": "岡山縣",
+    "region": "中國",
+    "lat": 34.665181,
+    "lng": 133.936053,
+    "name_original": "岡山城",
+    "name_zh": "岡山城",
+    "name_jp": "岡山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "烏城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "烏城"
+      },
+      {
+        "name_jp": "金烏城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "金烏城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc071",
+    "official_no": 71,
+    "type": "japan100castles",
+    "name": "福山城",
+    "name_en": "Fukuyama Castle",
+    "city": "廣島縣",
+    "region": "中國",
+    "lat": 34.491001,
+    "lng": 133.361142,
+    "name_original": "福山城",
+    "name_zh": "福山城",
+    "name_jp": "福山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "久松城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "久松城"
+      },
+      {
+        "name_jp": "葦陽城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "葦陽城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc072",
+    "official_no": 72,
+    "type": "japan100castles",
+    "name": "吉田郡山城",
+    "name_en": "Kōriyama Castle",
+    "city": "廣島縣",
+    "region": "中國",
+    "lat": 34.674286,
+    "lng": 132.709589,
+    "name_original": "吉田郡山城",
+    "name_zh": "吉田郡山城",
+    "name_jp": "郡山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc073",
+    "official_no": 73,
+    "type": "japan100castles",
+    "name": "廣島城",
+    "name_en": "Hiroshima Castle",
+    "city": "廣島縣",
+    "region": "中國",
+    "lat": 34.402778,
+    "lng": 132.459167,
+    "name_original": "廣島城",
+    "name_zh": "廣島城",
+    "name_jp": "広島城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "鯉城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "鯉城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc074",
+    "official_no": 74,
+    "type": "japan100castles",
+    "name": "岩國城",
+    "name_en": "Iwakuni Castle",
+    "city": "山口縣",
+    "region": "中國",
+    "lat": 34.175256,
+    "lng": 132.174231,
+    "name_original": "岩國城",
+    "name_zh": "岩國城",
+    "name_jp": "岩国城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "横山城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "横山城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc075",
+    "official_no": 75,
+    "type": "japan100castles",
+    "name": "萩城",
+    "name_en": "Hagi Castle",
+    "city": "山口縣",
+    "region": "中國",
+    "lat": 34.421419,
+    "lng": 131.381389,
+    "name_original": "萩城",
+    "name_zh": "萩城",
+    "name_jp": "萩城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "指月城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "指月城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc076",
+    "official_no": 76,
+    "type": "japan100castles",
+    "name": "德島城",
+    "name_en": "Tokushima Castle",
+    "city": "德島縣",
+    "region": "四國",
+    "lat": 34.075192,
+    "lng": 134.555275,
+    "name_original": "德島城",
+    "name_zh": "德島城",
+    "name_jp": "徳島城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc077",
+    "official_no": 77,
+    "type": "japan100castles",
+    "name": "高松城",
+    "name_en": "Takamatsu Castle",
+    "city": "香川縣",
+    "region": "四國",
+    "lat": 34.350056,
+    "lng": 134.050389,
+    "name_original": "高松城",
+    "name_zh": "高松城",
+    "name_jp": "高松城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "玉藻城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "玉藻城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc078",
+    "official_no": 78,
+    "type": "japan100castles",
+    "name": "丸龜城",
+    "name_en": "Marugame Castle",
+    "city": "香川縣",
+    "region": "四國",
+    "lat": 34.286286,
+    "lng": 133.800097,
+    "name_original": "丸龜城",
+    "name_zh": "丸龜城",
+    "name_jp": "丸亀城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "亀山城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "龜山城"
+      },
+      {
+        "name_jp": "蓬莱城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "蓬莱城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc079",
+    "official_no": 79,
+    "type": "japan100castles",
+    "name": "今治城",
+    "name_en": "Imabari Castle",
+    "city": "愛媛縣",
+    "region": "四國",
+    "lat": 34.0634,
+    "lng": 133.0068,
+    "name_original": "今治城",
+    "name_zh": "今治城",
+    "name_jp": "今治城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "吹揚城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "吹揚城"
+      },
+      {
+        "name_jp": "美須賀城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "美須賀城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc080",
+    "official_no": 80,
+    "type": "japan100castles",
+    "name": "湯築城",
+    "name_en": "Yuzuki Castle",
+    "city": "愛媛縣",
+    "region": "四國",
+    "lat": 33.848556,
+    "lng": 132.787194,
+    "name_original": "湯築城",
+    "name_zh": "湯築城",
+    "name_jp": "湯築城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "湯月城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "湯月城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc081",
+    "official_no": 81,
+    "type": "japan100castles",
+    "name": "松山城",
+    "name_en": "Matsuyama Castle",
+    "city": "愛媛縣",
+    "region": "四國",
+    "lat": 33.8456,
+    "lng": 132.7655,
+    "name_original": "松山城",
+    "name_zh": "松山城",
+    "name_jp": "松山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "金亀城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "金龜城"
+      },
+      {
+        "name_jp": "勝山城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "勝山城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc082",
+    "official_no": 82,
+    "type": "japan100castles",
+    "name": "大洲城",
+    "name_en": "Ōzu Castle",
+    "city": "愛媛縣",
+    "region": "四國",
+    "lat": 33.509539,
+    "lng": 132.541131,
+    "name_original": "大洲城",
+    "name_zh": "大洲城",
+    "name_jp": "大洲城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc083",
+    "official_no": 83,
+    "type": "japan100castles",
+    "name": "宇和島城",
+    "name_en": "Uwajima Castle",
+    "city": "愛媛縣",
+    "region": "四國",
+    "lat": 33.219478,
+    "lng": 132.565236,
+    "name_original": "宇和島城",
+    "name_zh": "宇和島城",
+    "name_jp": "宇和島城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "鶴島城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "鶴島城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc084",
+    "official_no": 84,
+    "type": "japan100castles",
+    "name": "高知城",
+    "name_en": "Kōchi Castle",
+    "city": "高知縣",
+    "region": "四國",
+    "lat": 33.561111,
+    "lng": 133.531389,
+    "name_original": "高知城",
+    "name_zh": "高知城",
+    "name_jp": "高知城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "鷹城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "鷹城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc085",
+    "official_no": 85,
+    "type": "japan100castles",
+    "name": "福岡城",
+    "name_en": "Fukuoka Castle",
+    "city": "福岡縣",
+    "region": "九州",
+    "lat": 33.584381,
+    "lng": 130.383103,
+    "name_original": "福岡城",
+    "name_zh": "福岡城",
+    "name_jp": "福岡城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "舞鶴城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "舞鶴城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc086",
+    "official_no": 86,
+    "type": "japan100castles",
+    "name": "大野城",
+    "name_en": "Ōno Castle",
+    "city": "福岡縣",
+    "region": "九州",
+    "lat": 33.538611,
+    "lng": 130.507222,
+    "name_original": "大野城",
+    "name_zh": "大野城",
+    "name_jp": "大野城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc087",
+    "official_no": 87,
+    "type": "japan100castles",
+    "name": "名護屋城",
+    "name_en": "Nagoya Castle",
+    "city": "佐賀縣",
+    "region": "九州",
+    "lat": 33.530316,
+    "lng": 129.869264,
+    "name_original": "名護屋城",
+    "name_zh": "名護屋城",
+    "name_jp": "名護屋城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc088",
+    "official_no": 88,
+    "type": "japan100castles",
+    "name": "吉野之里遺跡",
+    "name_en": "Yoshinogari",
+    "city": "佐賀縣",
+    "region": "九州",
+    "lat": 33.323611,
+    "lng": 130.390694,
+    "name_original": "吉野野里遺跡",
+    "name_zh": "吉野之里遺跡",
+    "name_jp": "吉野ヶ里",
+    "name_aliases": [
+      "吉野野里遺跡",
+      "吉野ヶ里遺跡",
+      "吉野ケ里遺跡"
+    ],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "official_chinese",
+    "name_reviewed_date": "2026-11-17",
+    "name_zh_source_url": "https://www.japan.travel/tw/spot/756/",
+    "name_zh_source_label": "吉野之里遺跡",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc089",
+    "official_no": 89,
+    "type": "japan100castles",
+    "name": "佐賀城",
+    "name_en": "Saga Castle",
+    "city": "佐賀縣",
+    "region": "九州",
+    "lat": 33.245744,
+    "lng": 130.302153,
+    "name_original": "佐賀城",
+    "name_zh": "佐賀城",
+    "name_jp": "佐賀城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "栄城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "栄城"
+      },
+      {
+        "name_jp": "沈み城",
+        "source_url": "https://jokaku.jp/business/great-castles/"
+      },
+      {
+        "name_jp": "亀甲城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "龜甲城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc090",
+    "official_no": 90,
+    "type": "japan100castles",
+    "name": "平戶城",
+    "name_en": "Hirado Castle",
+    "city": "長崎縣",
+    "region": "九州",
+    "lat": 33.368575,
+    "lng": 129.557567,
+    "name_original": "平戶城",
+    "name_zh": "平戶城",
+    "name_jp": "平戸城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "亀岡城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "龜岡城"
+      },
+      {
+        "name_jp": "日の岳城",
+        "source_url": "https://jokaku.jp/business/great-castles/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc091",
+    "official_no": 91,
+    "type": "japan100castles",
+    "name": "島原城",
+    "name_en": "Shimabara Castle",
+    "city": "長崎縣",
+    "region": "九州",
+    "lat": 32.789162,
+    "lng": 130.367222,
+    "name_original": "島原城",
+    "name_zh": "島原城",
+    "name_jp": "島原城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "森岳城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "森岳城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc092",
+    "official_no": 92,
+    "type": "japan100castles",
+    "name": "熊本城",
+    "name_en": "Kumamoto Castle",
+    "city": "熊本縣",
+    "region": "九州",
+    "lat": 32.806063,
+    "lng": 130.705972,
+    "name_original": "熊本城",
+    "name_zh": "熊本城",
+    "name_jp": "熊本城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "銀杏城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "銀杏城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc093",
+    "official_no": 93,
+    "type": "japan100castles",
+    "name": "人吉城",
+    "name_en": "Hitoyoshi Castle",
+    "city": "熊本縣",
+    "region": "九州",
+    "lat": 32.211083,
+    "lng": 130.766492,
+    "name_original": "人吉城",
+    "name_zh": "人吉城",
+    "name_jp": "人吉城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "求麻城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "求麻城"
+      },
+      {
+        "name_jp": "三日月城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "三日月城"
+      },
+      {
+        "name_jp": "繊月城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "繊月城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc094",
+    "official_no": 94,
+    "type": "japan100castles",
+    "name": "大分府內城",
+    "name_en": "Ōita Funai Castle",
+    "city": "大分縣",
+    "region": "九州",
+    "lat": 33.24013,
+    "lng": 131.611417,
+    "name_original": "大分府內城",
+    "name_zh": "大分府內城",
+    "name_jp": "大分府内城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "荷揚城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "荷揚城"
+      },
+      {
+        "name_jp": "白雉城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "白雉城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc095",
+    "official_no": 95,
+    "type": "japan100castles",
+    "name": "岡城",
+    "name_en": "Oka Castle",
+    "city": "大分縣",
+    "region": "九州",
+    "lat": 32.969217,
+    "lng": 131.408069,
+    "name_original": "岡城",
+    "name_zh": "岡城",
+    "name_jp": "岡城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "臥牛城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "臥牛城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc096",
+    "official_no": 96,
+    "type": "japan100castles",
+    "name": "飫肥城",
+    "name_en": "Obi Castle",
+    "city": "宮崎縣",
+    "region": "九州",
+    "lat": 31.629167,
+    "lng": 131.350278,
+    "name_original": "飫肥城",
+    "name_zh": "飫肥城",
+    "name_jp": "飫肥城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "舞鶴城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "舞鶴城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc097",
+    "official_no": 97,
+    "type": "japan100castles",
+    "name": "鹿兒島城",
+    "name_en": "Kagoshima Castle",
+    "city": "鹿兒島縣",
+    "region": "九州",
+    "lat": 31.598486,
+    "lng": 130.554611,
+    "name_original": "鹿兒島城",
+    "name_zh": "鹿兒島城",
+    "name_jp": "鹿児島城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "鶴丸城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "鶴丸城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc098",
+    "official_no": 98,
+    "type": "japan100castles",
+    "name": "今歸仁城",
+    "name_en": "Nakijin Castle",
+    "city": "沖繩縣",
+    "region": "沖繩",
+    "lat": 26.690833,
+    "lng": 127.930278,
+    "name_original": "今歸仁城",
+    "name_zh": "今歸仁城",
+    "name_jp": "今帰仁城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "北山城",
+        "source_url": "https://jokaku.jp/business/great-castles/",
+        "name_zh": "北山城"
+      },
+      {
+        "name_jp": "今帰仁グスク",
+        "source_url": "https://jokaku.jp/business/great-castles/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc099",
+    "official_no": 99,
+    "type": "japan100castles",
+    "name": "中城城",
+    "name_en": "Nakagusuku Castle",
+    "city": "沖繩縣",
+    "region": "沖繩",
+    "lat": 26.283889,
+    "lng": 127.801389,
+    "name_original": "中城城",
+    "name_zh": "中城城",
+    "name_jp": "中城城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jc100",
+    "official_no": 100,
+    "type": "japan100castles",
+    "name": "首里城",
+    "name_en": "Shuri Castle",
+    "city": "沖繩縣",
+    "region": "沖繩",
+    "lat": 26.217031,
+    "lng": 127.719475,
+    "name_original": "首里城",
+    "name_zh": "首里城",
+    "name_jp": "首里城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles/",
+    "name_alias_reviewed_date": "2026-11-18"
+  }
+]

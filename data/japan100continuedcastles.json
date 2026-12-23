@@ -1,0 +1,2858 @@
+[
+  {
+    "id": "jcc001",
+    "official_no": 101,
+    "type": "japan100continuedcastles",
+    "name": "志苔館",
+    "name_en": "Shinoridate Castle",
+    "city": "北海道",
+    "region": "北海道",
+    "lat": 41.7681,
+    "lng": 140.8358,
+    "name_original": "志苔館",
+    "name_zh": "志苔館",
+    "name_jp": "志苔館",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "志濃里館",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "志濃里館"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc002",
+    "official_no": 102,
+    "type": "japan100continuedcastles",
+    "name": "上之國勝山館",
+    "name_en": "Kaminokuni Katsuyamadate Castle",
+    "city": "北海道",
+    "region": "北海道",
+    "lat": 41.8015,
+    "lng": 140.1007,
+    "name_original": "上之國勝山館",
+    "name_zh": "上之國勝山館",
+    "name_jp": "上ノ国勝山館",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "和喜館（わきだて）",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/"
+      },
+      {
+        "name_jp": "脇館",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "脇館"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc003",
+    "official_no": 103,
+    "type": "japan100continuedcastles",
+    "name": "浪岡城",
+    "name_en": "Namioka Castle",
+    "city": "青森縣",
+    "region": "東北",
+    "lat": 40.7186,
+    "lng": 140.5975,
+    "name_original": "浪岡城",
+    "name_zh": "浪岡城",
+    "name_jp": "浪岡城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc004",
+    "official_no": 104,
+    "type": "japan100continuedcastles",
+    "name": "九戶城",
+    "name_en": "Kunohe Castle",
+    "city": "岩手縣",
+    "region": "東北",
+    "lat": 40.2694,
+    "lng": 141.3006,
+    "name_original": "九戶城",
+    "name_zh": "九戶城",
+    "name_jp": "九戸城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "福岡城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "福岡城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc005",
+    "official_no": 105,
+    "type": "japan100continuedcastles",
+    "name": "白石城",
+    "name_en": "Shiroishi Castle",
+    "city": "宮城縣",
+    "region": "東北",
+    "lat": 38.0025,
+    "lng": 140.6186,
+    "name_original": "白石城",
+    "name_zh": "白石城",
+    "name_jp": "白石城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "益岡城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "益岡城"
+      },
+      {
+        "name_jp": "桝岡城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "桝岡城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc006",
+    "official_no": 106,
+    "type": "japan100continuedcastles",
+    "name": "脇本城",
+    "name_en": "Wakimoto Castle",
+    "city": "秋田縣",
+    "region": "東北",
+    "lat": 39.9003,
+    "lng": 139.9017,
+    "name_original": "脇本城",
+    "name_zh": "脇本城",
+    "name_jp": "脇本城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "湧本城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "湧本城"
+      },
+      {
+        "name_jp": "生鼻城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "生鼻城"
+      },
+      {
+        "name_jp": "太平城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "太平城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc007",
+    "official_no": 107,
+    "type": "japan100continuedcastles",
+    "name": "秋田城",
+    "name_en": "Akita Castle",
+    "city": "秋田縣",
+    "region": "東北",
+    "lat": 39.74,
+    "lng": 140.0825,
+    "name_original": "秋田城",
+    "name_zh": "秋田城",
+    "name_jp": "秋田城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "最北の古代城柵官衙遺跡",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc008",
+    "official_no": 108,
+    "type": "japan100continuedcastles",
+    "name": "鶴岡城",
+    "name_en": "Tsuruoka Castle",
+    "city": "山形縣",
+    "region": "東北",
+    "lat": 38.72874,
+    "lng": 139.82455,
+    "name_original": "鶴岡城",
+    "name_zh": "鶴岡城",
+    "name_jp": "鶴ヶ岡城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "大宝寺城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "大寶寺城"
+      },
+      {
+        "name_jp": "大梵寺城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "大梵寺城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc009",
+    "official_no": 109,
+    "type": "japan100continuedcastles",
+    "name": "米澤城",
+    "name_en": "Yonezawa Castle",
+    "city": "山形縣",
+    "region": "東北",
+    "lat": 37.9086,
+    "lng": 140.1039,
+    "name_original": "米澤城",
+    "name_zh": "米澤城",
+    "name_jp": "米沢城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "舞鶴城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "舞鶴城"
+      },
+      {
+        "name_jp": "松ヶ岬城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc010",
+    "official_no": 110,
+    "type": "japan100continuedcastles",
+    "name": "三春城",
+    "name_en": "Miharu Castle",
+    "city": "福島縣",
+    "region": "東北",
+    "lat": 37.4425,
+    "lng": 140.4897,
+    "name_original": "三春城",
+    "name_zh": "三春城",
+    "name_jp": "三春城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "舞鶴城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "舞鶴城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc011",
+    "official_no": 111,
+    "type": "japan100continuedcastles",
+    "name": "向羽黑山城",
+    "name_en": "Mukaihaguroyama Castle",
+    "city": "福島縣",
+    "region": "東北",
+    "lat": 37.4525,
+    "lng": 139.8972,
+    "name_original": "向羽黒山城",
+    "name_zh": "向羽黑山城",
+    "name_jp": "向羽黒山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "岩崎城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "岩崎城"
+      },
+      {
+        "name_jp": "巌館（いわたて）",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc012",
+    "official_no": 112,
+    "type": "japan100continuedcastles",
+    "name": "笠間城",
+    "name_en": "Kasama Castle",
+    "city": "茨城縣",
+    "region": "關東",
+    "lat": 36.3814,
+    "lng": 140.2683,
+    "name_original": "笠間城",
+    "name_zh": "笠間城",
+    "name_jp": "笠間城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "桂城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "桂城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc013",
+    "official_no": 113,
+    "type": "japan100continuedcastles",
+    "name": "土浦城",
+    "name_en": "Tsuchiura Castle",
+    "city": "茨城縣",
+    "region": "關東",
+    "lat": 36.0847,
+    "lng": 140.1989,
+    "name_original": "土浦城",
+    "name_zh": "土浦城",
+    "name_jp": "土浦城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "亀城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "龜城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc014",
+    "official_no": 114,
+    "type": "japan100continuedcastles",
+    "name": "唐澤山城",
+    "name_en": "Karasawayama Castle",
+    "city": "栃木縣",
+    "region": "關東",
+    "lat": 36.3533,
+    "lng": 139.6006,
+    "name_original": "唐澤山城",
+    "name_zh": "唐澤山城",
+    "name_jp": "唐沢山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "根小屋城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "根小屋城"
+      },
+      {
+        "name_jp": "栃本城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "栃本城"
+      },
+      {
+        "name_jp": "牛ヶ城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc015",
+    "official_no": 115,
+    "type": "japan100continuedcastles",
+    "name": "名胡桃城",
+    "name_en": "Nagurumi Castle",
+    "city": "群馬縣",
+    "region": "關東",
+    "lat": 36.6575,
+    "lng": 138.9983,
+    "name_original": "名胡桃城",
+    "name_zh": "名胡桃城",
+    "name_jp": "名胡桃城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc016",
+    "official_no": 116,
+    "type": "japan100continuedcastles",
+    "name": "沼田城",
+    "name_en": "Numata Castle",
+    "city": "群馬縣",
+    "region": "關東",
+    "lat": 36.6436,
+    "lng": 139.04,
+    "name_original": "沼田城",
+    "name_zh": "沼田城",
+    "name_jp": "沼田城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "蔵内城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "藏内城"
+      },
+      {
+        "name_jp": "倉内城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "倉内城"
+      },
+      {
+        "name_jp": "霞城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "霞城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc017",
+    "official_no": 117,
+    "type": "japan100continuedcastles",
+    "name": "岩櫃城",
+    "name_en": "Iwabitsu Castle",
+    "city": "群馬縣",
+    "region": "關東",
+    "lat": 36.5622,
+    "lng": 138.8267,
+    "name_original": "岩櫃城",
+    "name_zh": "岩櫃城",
+    "name_jp": "岩櫃城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc018",
+    "official_no": 118,
+    "type": "japan100continuedcastles",
+    "name": "忍城",
+    "name_en": "Oshi Castle",
+    "city": "埼玉縣",
+    "region": "關東",
+    "lat": 36.1381,
+    "lng": 139.4539,
+    "name_original": "忍城",
+    "name_zh": "忍城",
+    "name_jp": "忍城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc019",
+    "official_no": 119,
+    "type": "japan100continuedcastles",
+    "name": "杉山城",
+    "name_en": "Sugiyama Castle",
+    "city": "埼玉縣",
+    "region": "關東",
+    "lat": 36.0506,
+    "lng": 139.3175,
+    "name_original": "杉山城",
+    "name_zh": "杉山城",
+    "name_jp": "杉山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc020",
+    "official_no": 120,
+    "type": "japan100continuedcastles",
+    "name": "菅谷館",
+    "name_en": "Sugaya Yakata",
+    "city": "埼玉縣",
+    "region": "關東",
+    "lat": 36.03556,
+    "lng": 139.32194,
+    "name_original": "菅谷館跡",
+    "name_zh": "菅谷館",
+    "name_jp": "菅谷館",
+    "name_aliases": [
+      "菅谷館跡"
+    ],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "菅谷城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "菅谷城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc021",
+    "official_no": 121,
+    "type": "japan100continuedcastles",
+    "name": "本佐倉城",
+    "name_en": "Motosakura Castle",
+    "city": "千葉縣",
+    "region": "關東",
+    "lat": 35.7281,
+    "lng": 140.2336,
+    "name_original": "本佐倉城",
+    "name_zh": "本佐倉城",
+    "name_jp": "本佐倉城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "将門山城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "将門山城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc022",
+    "official_no": 122,
+    "type": "japan100continuedcastles",
+    "name": "大多喜城",
+    "name_en": "Otaki Castle",
+    "city": "千葉縣",
+    "region": "關東",
+    "lat": 35.28588,
+    "lng": 140.23934,
+    "name_original": "大多喜城",
+    "name_zh": "大多喜城",
+    "name_jp": "大多喜城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "小田喜城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "小田喜城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc023",
+    "official_no": 123,
+    "type": "japan100continuedcastles",
+    "name": "瀧山城",
+    "name_en": "Takiyama Castle",
+    "city": "東京都",
+    "region": "關東",
+    "lat": 35.70196,
+    "lng": 139.32829,
+    "name_original": "瀧山城",
+    "name_zh": "瀧山城",
+    "name_jp": "滝山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc024",
+    "official_no": 124,
+    "type": "japan100continuedcastles",
+    "name": "品川台場",
+    "name_en": "Shinagawa Daiba",
+    "city": "東京都",
+    "region": "關東",
+    "lat": 35.6322,
+    "lng": 139.7725,
+    "name_original": "品川台場",
+    "name_zh": "品川台場",
+    "name_jp": "品川台場",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "品海砲台",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "品海砲台"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc025",
+    "official_no": 125,
+    "type": "japan100continuedcastles",
+    "name": "小机城",
+    "name_en": "Kozukue Castle",
+    "city": "神奈川縣",
+    "region": "關東",
+    "lat": 35.5089,
+    "lng": 139.5936,
+    "name_original": "小机城",
+    "name_zh": "小机城",
+    "name_jp": "小机城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "飯田城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "飯田城"
+      },
+      {
+        "name_jp": "根古屋城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "根古屋城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc026",
+    "official_no": 126,
+    "type": "japan100continuedcastles",
+    "name": "石垣山城",
+    "name_en": "Ishigakiyama Castle",
+    "city": "神奈川縣",
+    "region": "關東",
+    "lat": 35.2361,
+    "lng": 139.1306,
+    "name_original": "石垣山城",
+    "name_zh": "石垣山城",
+    "name_jp": "石垣山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "石垣山一夜城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "石垣山一夜城"
+      },
+      {
+        "name_jp": "一夜城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "一夜城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc027",
+    "official_no": 127,
+    "type": "japan100continuedcastles",
+    "name": "新府城",
+    "name_en": "Shinpu Castle",
+    "city": "山梨縣",
+    "region": "中部",
+    "lat": 35.7483,
+    "lng": 138.4239,
+    "name_original": "新府城",
+    "name_zh": "新府城",
+    "name_jp": "新府城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "新館",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "新館"
+      },
+      {
+        "name_jp": "御館韮崎",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "御館韮崎"
+      },
+      {
+        "name_jp": "新城韮崎",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "新城韮崎"
+      },
+      {
+        "name_jp": "お新府さん",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc028",
+    "official_no": 128,
+    "type": "japan100continuedcastles",
+    "name": "要害山城",
+    "name_en": "Yogaisan Castle",
+    "city": "山梨縣",
+    "region": "中部",
+    "lat": 35.6964,
+    "lng": 138.5997,
+    "name_original": "要害山城",
+    "name_zh": "要害山城",
+    "name_jp": "要害山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "要害城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "要害城"
+      },
+      {
+        "name_jp": "積水翠城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "積水翠城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc029",
+    "official_no": 129,
+    "type": "japan100continuedcastles",
+    "name": "龍岡城",
+    "name_en": "Tatsuoka Castle",
+    "city": "長野縣",
+    "region": "中部",
+    "lat": 36.1961,
+    "lng": 138.5125,
+    "name_original": "龍岡城",
+    "name_zh": "龍岡城",
+    "name_jp": "龍岡城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "龍岡城五稜郭",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "龍岡城五稜郭"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc030",
+    "official_no": 130,
+    "type": "japan100continuedcastles",
+    "name": "高島城",
+    "name_en": "Takashima Castle",
+    "city": "長野縣",
+    "region": "中部",
+    "lat": 36.0461,
+    "lng": 138.1136,
+    "name_original": "高島城",
+    "name_zh": "高島城",
+    "name_jp": "高島城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "諏訪の浮城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/"
+      },
+      {
+        "name_jp": "島崎城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "島崎城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc031",
+    "official_no": 131,
+    "type": "japan100continuedcastles",
+    "name": "村上城",
+    "name_en": "Murakami Castle",
+    "city": "新潟縣",
+    "region": "中部",
+    "lat": 38.2236,
+    "lng": 139.4839,
+    "name_original": "村上城",
+    "name_zh": "村上城",
+    "name_jp": "村上城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "舞鶴城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "舞鶴城"
+      },
+      {
+        "name_jp": "本庄城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "本庄城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc032",
+    "official_no": 132,
+    "type": "japan100continuedcastles",
+    "name": "高田城",
+    "name_en": "Takada Castle",
+    "city": "新潟縣",
+    "region": "中部",
+    "lat": 37.1089,
+    "lng": 138.2567,
+    "name_original": "高田城",
+    "name_zh": "高田城",
+    "name_jp": "高田城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "高陽城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "高陽城"
+      },
+      {
+        "name_jp": "螺城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "螺城"
+      },
+      {
+        "name_jp": "鮫ヶ城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/"
+      },
+      {
+        "name_jp": "関城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "関城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc033",
+    "official_no": 133,
+    "type": "japan100continuedcastles",
+    "name": "鮫尾城",
+    "name_en": "Samegao Castle",
+    "city": "新潟縣",
+    "region": "中部",
+    "lat": 37.0428,
+    "lng": 138.2197,
+    "name_original": "鮫ヶ尾城",
+    "name_zh": "鮫尾城",
+    "name_jp": "鮫ケ尾城",
+    "name_aliases": [
+      "鮫ヶ尾城"
+    ],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "editorial_translation",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "宮内古城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "宮内古城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc034",
+    "official_no": 134,
+    "type": "japan100continuedcastles",
+    "name": "富山城",
+    "name_en": "Toyama Castle",
+    "city": "富山縣",
+    "region": "中部",
+    "lat": 36.6931,
+    "lng": 137.2114,
+    "name_original": "富山城",
+    "name_zh": "富山城",
+    "name_jp": "富山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc035",
+    "official_no": 135,
+    "type": "japan100continuedcastles",
+    "name": "增山城",
+    "name_en": "Masuyama Castle",
+    "city": "富山縣",
+    "region": "中部",
+    "lat": 36.65135,
+    "lng": 137.04089,
+    "name_original": "增山城",
+    "name_zh": "增山城",
+    "name_jp": "増山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "和田城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "和田城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc036",
+    "official_no": 136,
+    "type": "japan100continuedcastles",
+    "name": "鳥越城",
+    "name_en": "Torigoe Castle",
+    "city": "石川縣",
+    "region": "中部",
+    "lat": 36.3364,
+    "lng": 136.6022,
+    "name_original": "鳥越城",
+    "name_zh": "鳥越城",
+    "name_jp": "鳥越城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "別宮城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "別宮城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc037",
+    "official_no": 137,
+    "type": "japan100continuedcastles",
+    "name": "福井城",
+    "name_en": "Fukui Castle",
+    "city": "福井縣",
+    "region": "中部",
+    "lat": 36.0653,
+    "lng": 136.2217,
+    "name_original": "福井城",
+    "name_zh": "福井城",
+    "name_jp": "福井城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "北庄城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "北庄城"
+      },
+      {
+        "name_jp": "福居城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "福居城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc038",
+    "official_no": 138,
+    "type": "japan100continuedcastles",
+    "name": "越前大野城",
+    "name_en": "Echizen Ono Castle",
+    "city": "福井縣",
+    "region": "中部",
+    "lat": 35.9861,
+    "lng": 136.4864,
+    "name_original": "越前大野城",
+    "name_zh": "越前大野城",
+    "name_jp": "越前大野城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "亀山城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "龜山城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc039",
+    "official_no": 139,
+    "type": "japan100continuedcastles",
+    "name": "佐柿國吉城",
+    "name_en": "Sagaki Kuniyoshi Castle",
+    "city": "福井縣",
+    "region": "中部",
+    "lat": 35.6033,
+    "lng": 135.9383,
+    "name_original": "佐柿國吉城",
+    "name_zh": "佐柿國吉城",
+    "name_jp": "佐柿国吉城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "国吉城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "國吉城"
+      },
+      {
+        "name_jp": "佐柿城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "佐柿城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc040",
+    "official_no": 140,
+    "type": "japan100continuedcastles",
+    "name": "玄蕃尾城",
+    "name_en": "Genbao Castle",
+    "city": "滋賀縣",
+    "region": "近畿",
+    "lat": 35.6039,
+    "lng": 136.1731,
+    "name_original": "玄蕃尾城",
+    "name_zh": "玄蕃尾城",
+    "name_jp": "玄蕃尾城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "内中尾山城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "内中尾山城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc041",
+    "official_no": 141,
+    "type": "japan100continuedcastles",
+    "name": "郡上八幡城",
+    "name_en": "Gujo Hachiman Castle",
+    "city": "岐阜縣",
+    "region": "中部",
+    "lat": 35.7533,
+    "lng": 136.9592,
+    "name_original": "郡上八幡城",
+    "name_zh": "郡上八幡城",
+    "name_jp": "郡上八幡城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "積翠城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "積翠城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc042",
+    "official_no": 142,
+    "type": "japan100continuedcastles",
+    "name": "苗木城",
+    "name_en": "Naegi Castle",
+    "city": "岐阜縣",
+    "region": "中部",
+    "lat": 35.5033,
+    "lng": 137.5028,
+    "name_original": "苗木城",
+    "name_zh": "苗木城",
+    "name_jp": "苗木城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "霞ヶ城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/"
+      },
+      {
+        "name_jp": "赤壁城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "赤壁城"
+      },
+      {
+        "name_jp": "高森城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "高森城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc043",
+    "official_no": 143,
+    "type": "japan100continuedcastles",
+    "name": "美濃金山城",
+    "name_en": "Mino-Kanayama Castle",
+    "city": "岐阜縣",
+    "region": "中部",
+    "lat": 35.51306,
+    "lng": 137.48528,
+    "name_original": "美濃金山城",
+    "name_zh": "美濃金山城",
+    "name_jp": "美濃金山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "烏峰城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "烏峰城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc044",
+    "official_no": 144,
+    "type": "japan100continuedcastles",
+    "name": "大垣城",
+    "name_en": "Ogaki Castle",
+    "city": "岐阜縣",
+    "region": "中部",
+    "lat": 35.3619,
+    "lng": 136.6161,
+    "name_original": "大垣城",
+    "name_zh": "大垣城",
+    "name_jp": "大垣城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "巨鹿城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "巨鹿城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc045",
+    "official_no": 145,
+    "type": "japan100continuedcastles",
+    "name": "興國寺城",
+    "name_en": "Kokokuji Castle",
+    "city": "靜岡縣",
+    "region": "中部",
+    "lat": 35.1328,
+    "lng": 138.8028,
+    "name_original": "興國寺城",
+    "name_zh": "興國寺城",
+    "name_jp": "興国寺城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "杜若城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "杜若城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc046",
+    "official_no": 146,
+    "type": "japan100continuedcastles",
+    "name": "諏訪原城",
+    "name_en": "Suwahara Castle",
+    "city": "靜岡縣",
+    "region": "中部",
+    "lat": 34.8058,
+    "lng": 138.1389,
+    "name_original": "諏訪原城",
+    "name_zh": "諏訪原城",
+    "name_jp": "諏訪原城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "牧野原城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "牧野原城"
+      },
+      {
+        "name_jp": "牧野城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "牧野城"
+      },
+      {
+        "name_jp": "扇城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "扇城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc047",
+    "official_no": 147,
+    "type": "japan100continuedcastles",
+    "name": "高天神城",
+    "name_en": "Takatenjin Castle",
+    "city": "靜岡縣",
+    "region": "中部",
+    "lat": 34.6985,
+    "lng": 138.03527,
+    "name_original": "高天神城",
+    "name_zh": "高天神城",
+    "name_jp": "高天神城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "鶴舞城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "鶴舞城"
+      },
+      {
+        "name_jp": "土方城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "土方城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc048",
+    "official_no": 148,
+    "type": "japan100continuedcastles",
+    "name": "濱松城",
+    "name_en": "Hamamatsu Castle",
+    "city": "靜岡縣",
+    "region": "中部",
+    "lat": 34.7114,
+    "lng": 137.725,
+    "name_original": "濱松城",
+    "name_zh": "濱松城",
+    "name_jp": "浜松城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "出世城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "出世城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc049",
+    "official_no": 149,
+    "type": "japan100continuedcastles",
+    "name": "小牧山城",
+    "name_en": "Komakiyama Castle",
+    "city": "愛知縣",
+    "region": "中部",
+    "lat": 35.2917,
+    "lng": 136.9122,
+    "name_original": "小牧山城",
+    "name_zh": "小牧山城",
+    "name_jp": "小牧山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "火車輪城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "火車輪城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc050",
+    "official_no": 150,
+    "type": "japan100continuedcastles",
+    "name": "古宮城",
+    "name_en": "Furumiya Castle",
+    "city": "愛知縣",
+    "region": "中部",
+    "lat": 34.9753,
+    "lng": 137.4419,
+    "name_original": "古宮城",
+    "name_zh": "古宮城",
+    "name_jp": "古宮城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc051",
+    "official_no": 151,
+    "type": "japan100continuedcastles",
+    "name": "吉田城",
+    "name_en": "Yoshida Castle",
+    "city": "愛知縣",
+    "region": "中部",
+    "lat": 34.7706,
+    "lng": 137.3931,
+    "name_original": "吉田城",
+    "name_zh": "吉田城",
+    "name_jp": "吉田城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "今橋城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "今橋城"
+      },
+      {
+        "name_jp": "豊橋城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "豐橋城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc052",
+    "official_no": 152,
+    "type": "japan100continuedcastles",
+    "name": "津城",
+    "name_en": "Tsu Castle",
+    "city": "三重縣",
+    "region": "近畿",
+    "lat": 34.7178,
+    "lng": 136.5097,
+    "name_original": "津城",
+    "name_zh": "津城",
+    "name_jp": "津城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "安濃津城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "安濃津城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc053",
+    "official_no": 153,
+    "type": "japan100continuedcastles",
+    "name": "多氣北畠氏城館",
+    "name_en": "Taki Kitabatake Clan Yakata",
+    "city": "三重縣",
+    "region": "近畿",
+    "lat": 34.5261,
+    "lng": 136.2758,
+    "name_original": "多氣北畠氏城館",
+    "name_zh": "多氣北畠氏城館",
+    "name_jp": "多気北畠氏城館",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "北畠氏館",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "北畠氏館"
+      },
+      {
+        "name_jp": "霧山城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "霧山城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18",
+    "display_name": "北畠氏館"
+  },
+  {
+    "id": "jcc054",
+    "official_no": 154,
+    "type": "japan100continuedcastles",
+    "name": "田丸城",
+    "name_en": "Tamaru Castle",
+    "city": "三重縣",
+    "region": "近畿",
+    "lat": 34.4883,
+    "lng": 136.6319,
+    "name_original": "田丸城",
+    "name_zh": "田丸城",
+    "name_jp": "田丸城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "玉丸城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "玉丸城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc055",
+    "official_no": 155,
+    "type": "japan100continuedcastles",
+    "name": "赤木城",
+    "name_en": "Akagi Castle",
+    "city": "三重縣",
+    "region": "近畿",
+    "lat": 33.9036,
+    "lng": 135.9189,
+    "name_original": "赤木城",
+    "name_zh": "赤木城",
+    "name_jp": "赤木城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc056",
+    "official_no": 156,
+    "type": "japan100continuedcastles",
+    "name": "鎌刃城",
+    "name_en": "Kamenoha Castle",
+    "city": "滋賀縣",
+    "region": "近畿",
+    "lat": 35.2958,
+    "lng": 136.3125,
+    "name_original": "鎌刃城",
+    "name_zh": "鎌刃城",
+    "name_jp": "鎌刃城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc057",
+    "official_no": 157,
+    "type": "japan100continuedcastles",
+    "name": "八幡山城",
+    "name_en": "Hachimanyama Castle",
+    "city": "滋賀縣",
+    "region": "近畿",
+    "lat": 35.1458,
+    "lng": 136.0894,
+    "name_original": "八幡山城",
+    "name_zh": "八幡山城",
+    "name_jp": "八幡山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "八幡城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "八幡城"
+      },
+      {
+        "name_jp": "近江八幡城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "近江八幡城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc058",
+    "official_no": 158,
+    "type": "japan100continuedcastles",
+    "name": "福知山城",
+    "name_en": "Fukuchiyama Castle",
+    "city": "京都府",
+    "region": "近畿",
+    "lat": 35.29688,
+    "lng": 135.12972,
+    "name_original": "福知山城",
+    "name_zh": "福知山城",
+    "name_jp": "福知山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc059",
+    "official_no": 159,
+    "type": "japan100continuedcastles",
+    "name": "芥川山城",
+    "name_en": "Akutagawayama Castle",
+    "city": "大阪府",
+    "region": "近畿",
+    "lat": 34.8692,
+    "lng": 135.6031,
+    "name_original": "芥川山城",
+    "name_zh": "芥川山城",
+    "name_jp": "芥川山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "芥川城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "芥川城"
+      },
+      {
+        "name_jp": "原城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "原城"
+      },
+      {
+        "name_jp": "三好山城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "三好山城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc060",
+    "official_no": 160,
+    "type": "japan100continuedcastles",
+    "name": "飯盛城",
+    "name_en": "Iimori Castle",
+    "city": "大阪府",
+    "region": "近畿",
+    "lat": 34.7214,
+    "lng": 135.645,
+    "name_original": "飯盛城",
+    "name_zh": "飯盛城",
+    "name_jp": "飯盛城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "飯盛山城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "飯盛山城"
+      },
+      {
+        "name_jp": "河内飯盛城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "河内飯盛城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc061",
+    "official_no": 161,
+    "type": "japan100continuedcastles",
+    "name": "岸和田城",
+    "name_en": "Kishiwada Castle",
+    "city": "大阪府",
+    "region": "近畿",
+    "lat": 34.4589,
+    "lng": 135.3711,
+    "name_original": "岸和田城",
+    "name_zh": "岸和田城",
+    "name_jp": "岸和田城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "千亀利城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "千龜利城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc062",
+    "official_no": 162,
+    "type": "japan100continuedcastles",
+    "name": "出石城・有子山城",
+    "name_en": "Izushi Castle and Arikoyama Castle",
+    "city": "兵庫縣",
+    "region": "近畿",
+    "lat": 35.4614,
+    "lng": 134.8778,
+    "name_original": "出石城・有子山城",
+    "name_zh": "出石城・有子山城",
+    "name_jp": "出石城・有子山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "石城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "石城",
+        "of": "出石城"
+      },
+      {
+        "name_jp": "高城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "高城",
+        "of": "有子山城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18",
+    "display_name": "出石城",
+    "name_relations": [
+      {
+        "kind": "同一入選項目",
+        "name_zh": "有子山城",
+        "name_jp": "有子山城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/"
+      }
+    ]
+  },
+  {
+    "id": "jcc063",
+    "official_no": 163,
+    "type": "japan100continuedcastles",
+    "name": "黑井城",
+    "name_en": "Kuroi Castle",
+    "city": "兵庫縣",
+    "region": "近畿",
+    "lat": 35.17917,
+    "lng": 135.10406,
+    "name_original": "黑井城",
+    "name_zh": "黑井城",
+    "name_jp": "黒井城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "保月城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "保月城"
+      },
+      {
+        "name_jp": "保築城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "保築城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc064",
+    "official_no": 164,
+    "type": "japan100continuedcastles",
+    "name": "洲本城",
+    "name_en": "Sumoto Castle",
+    "city": "兵庫縣",
+    "region": "近畿",
+    "lat": 34.3356,
+    "lng": 134.9011,
+    "name_original": "洲本城",
+    "name_zh": "洲本城",
+    "name_jp": "洲本城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "三熊城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "三熊城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc065",
+    "official_no": 165,
+    "type": "japan100continuedcastles",
+    "name": "大和郡山城",
+    "name_en": "Yamatokoriyama Castle",
+    "city": "奈良縣",
+    "region": "近畿",
+    "lat": 34.65192,
+    "lng": 135.77894,
+    "name_original": "大和郡山城",
+    "name_zh": "大和郡山城",
+    "name_jp": "大和郡山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc066",
+    "official_no": 166,
+    "type": "japan100continuedcastles",
+    "name": "宇陀松山城",
+    "name_en": "Uda-Matsuyama Castle",
+    "city": "奈良縣",
+    "region": "近畿",
+    "lat": 34.48278,
+    "lng": 135.93117,
+    "name_original": "宇陀松山城",
+    "name_zh": "宇陀松山城",
+    "name_jp": "宇陀松山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "秋山城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "秋山城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc067",
+    "official_no": 167,
+    "type": "japan100continuedcastles",
+    "name": "新宮城",
+    "name_en": "Shingu Castle",
+    "city": "和歌山縣",
+    "region": "近畿",
+    "lat": 33.7267,
+    "lng": 135.9922,
+    "name_original": "新宮城",
+    "name_zh": "新宮城",
+    "name_jp": "新宮城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "丹鶴城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "丹鶴城"
+      },
+      {
+        "name_jp": "沖見城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "沖見城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc068",
+    "official_no": 168,
+    "type": "japan100continuedcastles",
+    "name": "若櫻鬼之城",
+    "name_en": "Wakasa Onigajo Castle",
+    "city": "鳥取縣",
+    "region": "中國",
+    "lat": 35.33694,
+    "lng": 134.39806,
+    "name_original": "若櫻鬼之城",
+    "name_zh": "若櫻鬼之城",
+    "name_jp": "若桜鬼ケ城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "若桜城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "若櫻城"
+      },
+      {
+        "name_jp": "若佐城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "若佐城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc069",
+    "official_no": 169,
+    "type": "japan100continuedcastles",
+    "name": "米子城",
+    "name_en": "Yonago Castle",
+    "city": "鳥取縣",
+    "region": "中國",
+    "lat": 35.4228,
+    "lng": 133.3267,
+    "name_original": "米子城",
+    "name_zh": "米子城",
+    "name_jp": "米子城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "湊山金城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "湊山金城"
+      },
+      {
+        "name_jp": "久米城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "久米城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc070",
+    "official_no": 170,
+    "type": "japan100continuedcastles",
+    "name": "濱田城",
+    "name_en": "Hamada Castle",
+    "city": "島根縣",
+    "region": "中國",
+    "lat": 34.9014,
+    "lng": 132.0792,
+    "name_original": "濱田城",
+    "name_zh": "濱田城",
+    "name_jp": "浜田城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "亀山城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "龜山城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc071",
+    "official_no": 171,
+    "type": "japan100continuedcastles",
+    "name": "備中高松城",
+    "name_en": "Bitchu-Takamatsu Castle",
+    "city": "岡山縣",
+    "region": "中國",
+    "lat": 34.693,
+    "lng": 133.82204,
+    "name_original": "備中高松城",
+    "name_zh": "備中高松城",
+    "name_jp": "備中高松城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc072",
+    "official_no": 172,
+    "type": "japan100continuedcastles",
+    "name": "三原城",
+    "name_en": "Mihara Castle",
+    "city": "廣島縣",
+    "region": "中國",
+    "lat": 34.4003,
+    "lng": 133.0858,
+    "name_original": "三原城",
+    "name_zh": "三原城",
+    "name_jp": "三原城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "浮城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "浮城"
+      },
+      {
+        "name_jp": "玉壺城など",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc073",
+    "official_no": 173,
+    "type": "japan100continuedcastles",
+    "name": "新高山城",
+    "name_en": "Niitakayama Castle",
+    "city": "廣島縣",
+    "region": "中國",
+    "lat": 34.42034,
+    "lng": 132.97629,
+    "name_original": "新高山城",
+    "name_zh": "新高山城",
+    "name_jp": "新高山城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc074",
+    "official_no": 174,
+    "type": "japan100continuedcastles",
+    "name": "大內氏館・高嶺城",
+    "name_en": "Ouchi Clan Residence and Konomine Castle",
+    "city": "山口縣",
+    "region": "中國",
+    "lat": 34.18528,
+    "lng": 131.46242,
+    "name_original": "大內氏館・高嶺城",
+    "name_zh": "大內氏館・高嶺城",
+    "name_jp": "大内氏館・高嶺城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "高峰城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "高峰城",
+        "of": "高嶺城"
+      },
+      {
+        "name_jp": "鴻峰城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "鴻峰城",
+        "of": "高嶺城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18",
+    "display_name": "大內氏館",
+    "name_relations": [
+      {
+        "kind": "同一入選項目",
+        "name_zh": "高嶺城",
+        "name_jp": "高嶺城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/"
+      }
+    ]
+  },
+  {
+    "id": "jcc075",
+    "official_no": 175,
+    "type": "japan100continuedcastles",
+    "name": "勝瑞城",
+    "name_en": "Shozui Castle",
+    "city": "德島縣",
+    "region": "四國",
+    "lat": 34.1286,
+    "lng": 134.5053,
+    "name_original": "勝瑞城",
+    "name_zh": "勝瑞城",
+    "name_jp": "勝瑞城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "阿波屋形",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "阿波屋形"
+      },
+      {
+        "name_jp": "下屋形",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "下屋形"
+      },
+      {
+        "name_jp": "勝瑞屋形",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "勝瑞屋形"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc076",
+    "official_no": 176,
+    "type": "japan100continuedcastles",
+    "name": "一宮城",
+    "name_en": "Ichinomiya Castle",
+    "city": "德島縣",
+    "region": "四國",
+    "lat": 34.0375,
+    "lng": 134.4628,
+    "name_original": "一宮城",
+    "name_zh": "一宮城",
+    "name_jp": "一宮城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc077",
+    "official_no": 177,
+    "type": "japan100continuedcastles",
+    "name": "引田城",
+    "name_en": "Hiketa Castle",
+    "city": "香川縣",
+    "region": "四國",
+    "lat": 34.2272,
+    "lng": 134.4089,
+    "name_original": "引田城",
+    "name_zh": "引田城",
+    "name_jp": "引田城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc078",
+    "official_no": 178,
+    "type": "japan100continuedcastles",
+    "name": "能島城",
+    "name_en": "Noshima Castle",
+    "city": "愛媛縣",
+    "region": "四國",
+    "lat": 34.1614,
+    "lng": 133.0825,
+    "name_original": "能島城",
+    "name_zh": "能島城",
+    "name_jp": "能島城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc079",
+    "official_no": 179,
+    "type": "japan100continuedcastles",
+    "name": "河後森城",
+    "name_en": "Kagomori Castle",
+    "city": "愛媛縣",
+    "region": "四國",
+    "lat": 33.2711,
+    "lng": 132.7164,
+    "name_original": "河後森城",
+    "name_zh": "河後森城",
+    "name_jp": "河後森城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc080",
+    "official_no": 180,
+    "type": "japan100continuedcastles",
+    "name": "岡豐城",
+    "name_en": "Oko Castle",
+    "city": "高知縣",
+    "region": "四國",
+    "lat": 33.5961,
+    "lng": 133.6339,
+    "name_original": "岡豐城",
+    "name_zh": "岡豐城",
+    "name_jp": "岡豊城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc081",
+    "official_no": 181,
+    "type": "japan100continuedcastles",
+    "name": "小倉城",
+    "name_en": "Kokura Castle",
+    "city": "福岡縣",
+    "region": "九州",
+    "lat": 33.8844,
+    "lng": 130.8742,
+    "name_original": "小倉城",
+    "name_zh": "小倉城",
+    "name_jp": "小倉城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "勝山城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "勝山城"
+      },
+      {
+        "name_jp": "湧金城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "湧金城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc082",
+    "official_no": 182,
+    "type": "japan100continuedcastles",
+    "name": "水城",
+    "name_en": "Mizuki Fortress",
+    "city": "福岡縣",
+    "region": "九州",
+    "lat": 33.5222,
+    "lng": 130.5097,
+    "name_original": "水城",
+    "name_zh": "水城",
+    "name_jp": "水城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc083",
+    "official_no": 183,
+    "type": "japan100continuedcastles",
+    "name": "久留米城",
+    "name_en": "Kurume Castle",
+    "city": "福岡縣",
+    "region": "九州",
+    "lat": 33.3236,
+    "lng": 130.5056,
+    "name_original": "久留米城",
+    "name_zh": "久留米城",
+    "name_jp": "久留米城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "笹原城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "笹原城"
+      },
+      {
+        "name_jp": "篠原城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "篠原城"
+      },
+      {
+        "name_jp": "篠山城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "篠山城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc084",
+    "official_no": 184,
+    "type": "japan100continuedcastles",
+    "name": "基肄城",
+    "name_en": "Kii Castle",
+    "city": "佐賀縣",
+    "region": "九州",
+    "lat": 33.4472,
+    "lng": 130.5186,
+    "name_original": "基肄城",
+    "name_zh": "基肄城",
+    "name_jp": "基肄城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "椽城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "椽城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc085",
+    "official_no": 185,
+    "type": "japan100continuedcastles",
+    "name": "唐津城",
+    "name_en": "Karatsu Castle",
+    "city": "佐賀縣",
+    "region": "九州",
+    "lat": 33.4536,
+    "lng": 129.9792,
+    "name_original": "唐津城",
+    "name_zh": "唐津城",
+    "name_jp": "唐津城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "舞鶴城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "舞鶴城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc086",
+    "official_no": 186,
+    "type": "japan100continuedcastles",
+    "name": "金田城",
+    "name_en": "Kaneda Castle",
+    "city": "長崎縣",
+    "region": "九州",
+    "lat": 34.301,
+    "lng": 129.2734,
+    "name_original": "金田城",
+    "name_zh": "金田城",
+    "name_jp": "金田城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "金田城（かなたのき）",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc087",
+    "official_no": 187,
+    "type": "japan100continuedcastles",
+    "name": "福江城",
+    "name_en": "Fukue Castle",
+    "city": "長崎縣",
+    "region": "九州",
+    "lat": 32.6953,
+    "lng": 128.8475,
+    "name_original": "福江城",
+    "name_zh": "福江城",
+    "name_jp": "福江城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "石田城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "石田城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc088",
+    "official_no": 188,
+    "type": "japan100continuedcastles",
+    "name": "原城",
+    "name_en": "Hara Castle",
+    "city": "長崎縣",
+    "region": "九州",
+    "lat": 32.62914,
+    "lng": 130.25429,
+    "name_original": "原城",
+    "name_zh": "原城",
+    "name_jp": "原城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "日暮城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "日暮城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc089",
+    "official_no": 189,
+    "type": "japan100continuedcastles",
+    "name": "鞠智城",
+    "name_en": "Kikuchi Castle",
+    "city": "熊本縣",
+    "region": "九州",
+    "lat": 33.0039,
+    "lng": 130.7917,
+    "name_original": "鞠智城",
+    "name_zh": "鞠智城",
+    "name_jp": "鞠智城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "鞠智城（くくちのき）",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc090",
+    "official_no": 190,
+    "type": "japan100continuedcastles",
+    "name": "八代城",
+    "name_en": "Yatsushiro Castle",
+    "city": "熊本縣",
+    "region": "九州",
+    "lat": 32.5075,
+    "lng": 130.5986,
+    "name_original": "八代城",
+    "name_zh": "八代城",
+    "name_jp": "八代城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "松江城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "松江城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc091",
+    "official_no": 191,
+    "type": "japan100continuedcastles",
+    "name": "中津城",
+    "name_en": "Nakatsu Castle",
+    "city": "大分縣",
+    "region": "九州",
+    "lat": 33.6067,
+    "lng": 131.1878,
+    "name_original": "中津城",
+    "name_zh": "中津城",
+    "name_jp": "中津城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "丸山城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "丸山城"
+      },
+      {
+        "name_jp": "人家城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "人家城"
+      },
+      {
+        "name_jp": "扇城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "扇城"
+      },
+      {
+        "name_jp": "小犬丸城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "小犬丸城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc092",
+    "official_no": 192,
+    "type": "japan100continuedcastles",
+    "name": "角牟禮城",
+    "name_en": "Tsunomure Castle",
+    "city": "大分縣",
+    "region": "九州",
+    "lat": 33.2806,
+    "lng": 131.1558,
+    "name_original": "角牟禮城",
+    "name_zh": "角牟禮城",
+    "name_jp": "角牟礼城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "角埋城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "角埋城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc093",
+    "official_no": 193,
+    "type": "japan100continuedcastles",
+    "name": "臼杵城",
+    "name_en": "Usuki Castle",
+    "city": "大分縣",
+    "region": "九州",
+    "lat": 33.1231,
+    "lng": 131.8089,
+    "name_original": "臼杵城",
+    "name_zh": "臼杵城",
+    "name_jp": "臼杵城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "丹生島城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "丹生島城"
+      },
+      {
+        "name_jp": "亀城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "龜城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc094",
+    "official_no": 194,
+    "type": "japan100continuedcastles",
+    "name": "佐伯城",
+    "name_en": "Saiki Castle",
+    "city": "大分縣",
+    "region": "九州",
+    "lat": 32.9606,
+    "lng": 131.8986,
+    "name_original": "佐伯城",
+    "name_zh": "佐伯城",
+    "name_jp": "佐伯城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "鶴屋城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "鶴屋城"
+      },
+      {
+        "name_jp": "鶴ヶ城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "鶴城"
+      },
+      {
+        "name_jp": "塩屋城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "鹽屋城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc095",
+    "official_no": 195,
+    "type": "japan100continuedcastles",
+    "name": "延岡城",
+    "name_en": "Nobeoka Castle",
+    "city": "宮崎縣",
+    "region": "九州",
+    "lat": 32.5819,
+    "lng": 131.6622,
+    "name_original": "延岡城",
+    "name_zh": "延岡城",
+    "name_jp": "延岡城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "亀井城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "龜井城"
+      },
+      {
+        "name_jp": "縣城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "縣城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc096",
+    "official_no": 196,
+    "type": "japan100continuedcastles",
+    "name": "佐土原城",
+    "name_en": "Sadowara Castle",
+    "city": "宮崎縣",
+    "region": "九州",
+    "lat": 32.0506,
+    "lng": 131.4339,
+    "name_original": "佐土原城",
+    "name_zh": "佐土原城",
+    "name_jp": "佐土原城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "鶴松城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "鶴松城"
+      },
+      {
+        "name_jp": "田島之城",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/",
+        "name_zh": "田島之城"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc097",
+    "official_no": 197,
+    "type": "japan100continuedcastles",
+    "name": "志布志城",
+    "name_en": "Shibushi Castle",
+    "city": "鹿兒島縣",
+    "region": "九州",
+    "lat": 31.4828,
+    "lng": 131.1031,
+    "name_original": "志布志城",
+    "name_zh": "志布志城",
+    "name_jp": "志布志城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc098",
+    "official_no": 198,
+    "type": "japan100continuedcastles",
+    "name": "知覽城",
+    "name_en": "Chiran Castle",
+    "city": "鹿兒島縣",
+    "region": "九州",
+    "lat": 31.3653,
+    "lng": 130.4508,
+    "name_original": "知覽城",
+    "name_zh": "知覽城",
+    "name_jp": "知覧城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc099",
+    "official_no": 199,
+    "type": "japan100continuedcastles",
+    "name": "座喜味城",
+    "name_en": "Zakimi Gusuku",
+    "city": "沖繩縣",
+    "region": "沖繩",
+    "lat": 26.4083,
+    "lng": 127.7425,
+    "name_original": "座喜味城",
+    "name_zh": "座喜味城",
+    "name_jp": "座喜味城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "座喜味城（ざきみぐすく）",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  },
+  {
+    "id": "jcc100",
+    "official_no": 200,
+    "type": "japan100continuedcastles",
+    "name": "勝連城",
+    "name_en": "Katsuren Gusuku",
+    "city": "沖繩縣",
+    "region": "沖繩",
+    "lat": 26.3308,
+    "lng": 127.8789,
+    "name_original": "勝連城",
+    "name_zh": "勝連城",
+    "name_jp": "勝連城",
+    "name_aliases": [],
+    "name_jp_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_zh_basis": "traditional_character_form",
+    "name_reviewed_date": "2026-11-17",
+    "name_variants": [
+      {
+        "name_jp": "勝連城（かつれんぐすく）",
+        "source_url": "https://jokaku.jp/business/great-castles-sequel/"
+      }
+    ],
+    "name_alias_review_source_url": "https://jokaku.jp/business/great-castles-sequel/",
+    "name_alias_reviewed_date": "2026-11-18"
+  }
+]

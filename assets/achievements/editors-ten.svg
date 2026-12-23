@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">小百岳十選</title>
+  <defs>
+    <clipPath id="badge">
+      <circle cx="32" cy="32" r="29" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#badge)" stroke="#111" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="64" height="64" fill="#a9d9c8" stroke="none" />
+    <g transform="translate(1.6 1.6) scale(.95)">
+      <path fill="#926038" d="M8.4 20.8Q20.3 15.1 32 21Q43.7 15.1 55.6 20.8V47.4Q43 43.7 32 49Q21 43.7 8.4 47.4Z" />
+      <path fill="#fffaf2" d="M11.4 17.7Q22.3 13.6 32 20.1Q41.7 13.6 52.6 17.7V43.8Q41.5 40.5 32 46.3Q22.5 40.5 11.4 43.8Z" />
+      <path fill="none" d="M32 20.1V46.3" />
+      <path fill="#93daff" d="M15.2 22.1Q22.2 20.2 28.1 23.4V36.2Q21.3 34.5 15.2 36.5Z" />
+      <path fill="#9ccc72" d="M15.2 31.8Q19.1 27 22.3 31.4Q25.5 27.5 28.1 29.5V36.2Q21.3 34.5 15.2 36.5Z" />
+      <g fill="#437c57" stroke-width=".8">
+        <circle cx="39.3" cy="22.5" r="1.15" /><circle cx="46.3" cy="21.6" r="1.15" />
+        <circle cx="39.3" cy="26.5" r="1.15" /><circle cx="46.3" cy="25.6" r="1.15" />
+        <circle cx="39.3" cy="30.5" r="1.15" /><circle cx="46.3" cy="29.6" r="1.15" />
+        <circle cx="39.3" cy="34.5" r="1.15" /><circle cx="46.3" cy="33.6" r="1.15" />
+        <circle cx="39.3" cy="38.5" r="1.15" /><circle cx="46.3" cy="37.6" r="1.15" />
+      </g>
+    </g>
+  </g>
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#111" stroke-width="2" />
+</svg>

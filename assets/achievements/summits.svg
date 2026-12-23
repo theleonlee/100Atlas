@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">三地之巔</title>
+  <!-- 山形取自 taiwan100peaks-10.svg、japan100mountains-10.svg、korea100mountains-10.svg。 -->
+  <defs>
+    <clipPath id="badge">
+      <circle cx="32" cy="32" r="29" />
+    </clipPath>
+    <clipPath id="upper"><rect width="64" height="24" /></clipPath>
+    <clipPath id="middle"><rect y="24" width="64" height="18" /></clipPath>
+    <clipPath id="lower"><rect y="42" width="64" height="22" /></clipPath>
+  </defs>
+  <g clip-path="url(#badge)" stroke="#111" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="64" height="64" fill="#2e558a" stroke="none" />
+    <g clip-path="url(#upper)">
+      <g transform="translate(6.6560 -6.16) scale(0.7920 .72)">
+        <path fill="#93daff" vector-effect="non-scaling-stroke" d="M4.8 42C10.2 40 14.5 36.4 18 33Q22.2 29.3 25.8 24.5Q26.8 23 28.1 23H35.9Q37.1 23 38.1 24.5Q42 29.6 46 34C50.2 37.9 54.3 40.3 59.2 42L65 45V65H-1V45Z" />
+        <path fill="#fff" vector-effect="non-scaling-stroke" d="M18 33Q22.2 29.3 25.8 24.5Q26.8 23 28.1 23H35.9Q37.1 23 38.1 24.5Q42 29.6 46 34C43.4 35 41.5 32.3 39.7 33.2C38.1 33.9 38.1 36.1 36.6 36.1C35.1 36.1 34 33.2 32.5 33.7C30.8 34.2 30.2 37 28.7 36.7C27.4 36.5 27.4 33.6 25.9 33.5C24.4 33.4 23.6 35 22.3 34.5Q20.6 33.8 18 33Z" />
+      </g>
+    </g>
+    <g clip-path="url(#middle)">
+      <rect y="23" width="64" height="22" fill="#a9d9c8" stroke="none" />
+      <g transform="translate(7.04 6) scale(.78)">
+        <path fill="#437c57" stroke="none" d="M-10 38.5L0 37.5L8 36.7L15 34.6L21 31.4L24 32L28 27.3L31.4 25.5L35 25L38.4 26L41.2 30L45.4 32.2L50.7 34.6L57 36L64 38.6L74 41V65H-10Z" />
+        <path fill="#9ccc72" stroke="none" d="M45.4 32.2Q45.55 35.6 45.3 38.15Q45.05 40.45 42.4 41.25L32.5 43.5Q30.35 44 30 46.2Q29.75 49.15 26.8 50.4L21.2 53.1Q17.3 54.9 14.9 58.6L11.5 65H0V37.5L8 36.7L15 34.6L21 31.4L24 32L28 27.3L31.4 25.5L35 25L38.4 26L41.2 30Z" />
+        <path fill="#437c57" stroke="none" d="M-10 38.5L0 37.5L8 36.7L15 34.6L21 31.4L24 32L21.6 35.2L20.9 39.3L17.9 41.6L15.5 46.9L11.1 50.3L0 52Z" />
+        <path fill="#437c57" stroke="none" d="M35 25L38.4 26L41.2 30L39.2 30.3L37.6 32.9L34.6 34.8L32.6 37.8L33.5 33.7L33.7 30.2Z" />
+        <path fill="none" vector-effect="non-scaling-stroke" d="M45.4 32.2Q45.55 35.6 45.3 38.15Q45.05 40.45 42.4 41.25L32.5 43.5Q30.35 44 30 46.2Q29.75 49.15 26.8 50.4L21.2 53.1Q17.3 54.9 14.9 58.6L11.5 65 M24 32L21.6 35.2L20.9 39.3L17.9 41.6L15.5 46.9L11.1 50.3L0 52 M35 25L33.7 30.2L33.5 33.7L32.6 37.8L34.6 34.8L37.6 32.9L39.2 30.3L41.2 30" />
+        <path fill="none" vector-effect="non-scaling-stroke" d="M-10 38.5L0 37.5L8 36.7L15 34.6L21 31.4L24 32L28 27.3L31.4 25.5L35 25L38.4 26L41.2 30L45.4 32.2L50.7 34.6L57 36L64 38.6L74 41" />
+      </g>
+    </g>
+    <g clip-path="url(#lower)">
+      <rect y="41" width="64" height="23" fill="#ddd2f2" stroke="none" />
+      <g transform="translate(7.36 24.9) scale(.77)">
+        <path fill="#505478" stroke="none" d="M0 43Q6.8 39.9 13 35.6Q18.9 31.4 24 27.5Q29 25.4 34 25.2Q39.5 25 43.2 28.6Q48.7 33.2 53.4 36.4Q58.3 39.8 64 41.8V65H0Z" />
+        <path fill="#fff" stroke="none" d="M13 35.6Q18.9 31.4 24 27.5Q29 25.4 34 25.2Q39.5 25 43.2 28.6Q48.7 33.2 53.4 36.4C51.1 37.1 50 39.2 47.8 38.7C45.8 38.3 45.1 36.9 42.8 37.8C40.8 38.7 39.3 41.2 36.5 40.7C34.1 40.4 32.3 38.5 30 39.2C27.9 39.6 26.9 41 24.6 40.6C22.8 40.3 21.9 38.5 20.2 38.2C18.8 38 17.6 39 15.9 37.8C14.8 37 14.5 36.3 13 35.6Z" />
+        <path fill="#a99bc8" vector-effect="non-scaling-stroke" d="M25.8 30.2C26.1 28.8 29.5 27.8 33.1 27.8C36.7 27.8 40 29 40.4 30.4C40.7 31.9 37 33.1 33.7 33.2C30.2 33.3 25.5 32.1 25.8 30.2Z" />
+        <path fill="none" vector-effect="non-scaling-stroke" d="M0 43Q6.8 39.9 13 35.6Q18.9 31.4 24 27.5Q29 25.4 34 25.2Q39.5 25 43.2 28.6Q48.7 33.2 53.4 36.4Q58.3 39.8 64 41.8M53.4 36.4C51.1 37.1 50 39.2 47.8 38.7C45.8 38.3 45.1 36.9 42.8 37.8C40.8 38.7 39.3 41.2 36.5 40.7C34.1 40.4 32.3 38.5 30 39.2C27.9 39.6 26.9 41 24.6 40.6C22.8 40.3 21.9 38.5 20.2 38.2C18.8 38 17.6 39 15.9 37.8C14.8 37 14.5 36.3 13 35.6" />
+      </g>
+    </g>
+    <path fill="none" d="M0 24H64M0 42H64" />
+  </g>
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#111" stroke-width="2" />
+</svg>

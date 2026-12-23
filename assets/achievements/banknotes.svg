@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">鈔票上的山</title>
+  <defs>
+    <clipPath id="badge">
+      <circle cx="32" cy="32" r="29" />
+    </clipPath>
+    <g id="small-note" stroke-width=".68" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="-7" y="-3.7" width="14" height="7.4" rx=".8" />
+      <path fill="none" d="M-4.8 1.25H-2.6L-.7-.65L.3-.5L1.8-2L4.6 1.25" />
+      <path fill="none" d="M-4.9-1.6h1.5" />
+    </g>
+  </defs>
+  <g clip-path="url(#badge)" stroke="#171717" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="64" height="64" fill="#fffaf2" stroke="none" />
+    <g opacity=".58">
+      <use href="#small-note" fill="#c4d5e5" stroke="#647e9e" transform="translate(18 12.5) rotate(-37) scale(2.2)" />
+      <use href="#small-note" fill="#d5bdd0" stroke="#6e506a" transform="translate(17.5 38.5) rotate(15) scale(2.2)" />
+      <use href="#small-note" fill="#ebd5ae" stroke="#957249" transform="translate(51 31) rotate(52) scale(2.2)" />
+      <use href="#small-note" fill="#c4d5e5" stroke="#647e9e" transform="translate(38.5 15) rotate(-37) scale(2.2)" />
+      <use href="#small-note" fill="#c4d5e5" stroke="#647e9e" transform="translate(10 8) rotate(-31) scale(2.22)" />
+      <use href="#small-note" fill="#ebd5ae" stroke="#957249" transform="translate(31 4) rotate(8) scale(2.35)" />
+      <use href="#small-note" fill="#d5bdd0" stroke="#6e506a" transform="translate(52 8) rotate(34) scale(2.18)" />
+      <use href="#small-note" fill="#d5bdd0" stroke="#6e506a" transform="translate(6 25) rotate(-68) scale(2.16)" />
+      <use href="#small-note" fill="#ebd5ae" stroke="#957249" transform="translate(60 22) rotate(54) scale(2.28)" />
+      <use href="#small-note" fill="#ebd5ae" stroke="#957249" transform="translate(2 39) rotate(-76) scale(2.3)" />
+      <use href="#small-note" fill="#d5bdd0" stroke="#6e506a" transform="translate(63 39) rotate(73) scale(2.28)" />
+      <use href="#small-note" fill="#d5bdd0" stroke="#6e506a" transform="translate(10 50) rotate(42) scale(2.18)" />
+      <use href="#small-note" fill="#c4d5e5" stroke="#647e9e" transform="translate(54 49) rotate(-36) scale(2.25)" />
+      <use href="#small-note" fill="#c4d5e5" stroke="#647e9e" transform="translate(19 60) rotate(-17) scale(2.24)" />
+      <use href="#small-note" fill="#ebd5ae" stroke="#957249" transform="translate(34 61) rotate(9) scale(2.22)" />
+      <use href="#small-note" fill="#d5bdd0" stroke="#6e506a" transform="translate(53 59) rotate(42) scale(2.22)" />
+      <use href="#small-note" fill="#ebd5ae" stroke="#957249" transform="translate(22 25) rotate(20) scale(2.45)" />
+      <use href="#small-note" fill="#c4d5e5" stroke="#647e9e" transform="translate(44 24) rotate(-19) scale(2.38)" />
+      <use href="#small-note" fill="#d5bdd0" stroke="#6e506a" transform="translate(36 37) rotate(27) scale(2.62)" />
+      <use href="#small-note" fill="#c4d5e5" stroke="#647e9e" transform="translate(24 45) rotate(-18) scale(2.26)" />
+      <use href="#small-note" fill="#ebd5ae" stroke="#957249" transform="translate(46 45) rotate(11) scale(2.2)" />
+      <use href="#small-note" fill="#ebd5ae" stroke="#957249" transform="translate(46.8 11.1) rotate(62) scale(1.25)" />
+      <use href="#small-note" fill="#d5bdd0" stroke="#6e506a" transform="translate(20.1 9) rotate(39) scale(1.1)" />
+      <use href="#small-note" fill="#c4d5e5" stroke="#647e9e" transform="translate(37 9.5) rotate(-24) scale(1.4)" />
+      <use href="#small-note" fill="#ebd5ae" stroke="#957249" transform="translate(22.5 16) rotate(-38) scale(1.31)" />
+      <use href="#small-note" fill="#d5bdd0" stroke="#6e506a" transform="translate(5.2 23) rotate(-16) scale(1.39)" />
+      <use href="#small-note" fill="#c4d5e5" stroke="#647e9e" transform="translate(12.3 29.2) rotate(68) scale(1.52)" />
+      <use href="#small-note" fill="#ebd5ae" stroke="#957249" transform="translate(52.8 20.8) rotate(-46) scale(1.61)" />
+      <use href="#small-note" fill="#d5bdd0" stroke="#6e506a" transform="translate(58 30.4) rotate(51) scale(1.41)" />
+      <use href="#small-note" fill="#ebd5ae" stroke="#957249" transform="translate(5 39.8) rotate(35) scale(1.35)" />
+      <use href="#small-note" fill="#c4d5e5" stroke="#647e9e" transform="translate(57.5 39) rotate(-64) scale(1.33)" />
+      <use href="#small-note" fill="#d5bdd0" stroke="#6e506a" transform="translate(11.4 49.7) rotate(-32) scale(1.51)" />
+      <use href="#small-note" fill="#ebd5ae" stroke="#957249" transform="translate(26 55.6) rotate(-29) scale(1.13)" />
+      <use href="#small-note" fill="#c4d5e5" stroke="#647e9e" transform="translate(35 51.4) rotate(52) scale(1.65)" />
+      <use href="#small-note" fill="#ebd5ae" stroke="#957249" transform="translate(48.8 50.4) rotate(-41) scale(1.47)" />
+      <use href="#small-note" fill="#d5bdd0" stroke="#6e506a" transform="translate(51.2 61.1) rotate(28) scale(1.28)" />
+      <use href="#small-note" fill="#c4d5e5" stroke="#647e9e" transform="translate(19.1 58.7) rotate(20) scale(1.2)" />
+      <use href="#small-note" fill="#d5bdd0" stroke="#6e506a" transform="translate(30.4 61.4) rotate(29) scale(1.42)" />
+      <use href="#small-note" fill="#c4d5e5" stroke="#647e9e" transform="translate(58.2 48.6) rotate(-50) scale(1.07)" />
+    </g>
+    <g transform="translate(32 32) scale(.86) translate(-32 -32)" stroke-width="1.395349">
+      <g transform="rotate(-10 32 32)">
+        <rect x="9" y="17.2" width="44.2" height="23" rx=".55" fill="#dec298" />
+        <rect x="11" y="19.5" width="40.2" height="18.5" rx=".55" fill="#ebd5ae" />
+        <text x="13.1" y="24" fill="#71533b" stroke="none" font-family="Arial,sans-serif" font-size="4.2" font-weight="700">500</text>
+        <path fill="none" d="M27 28L34 24L38 24L40 28L47 31" stroke="#957249" stroke-width="1.046512" />
+      </g>
+      <g transform="rotate(9 32 31)">
+        <rect x="21" y="17.6" width="34" height="23" rx=".55" fill="#bca4ba" />
+        <rect x="23" y="19.6" width="30" height="19" rx=".55" fill="#d5bdd0" />
+        <text x="40.4" y="24" fill="#6e506a" stroke="none" font-family="Arial,sans-serif" font-size="3.9" font-weight="700">2000</text>
+      </g>
+      <rect x="8" y="27.8" width="48" height="23.3" rx=".55" fill="#8faac8" />
+      <rect x="10.2" y="30" width="43.6" height="19" rx=".55" fill="#c4d5e5" />
+      <text x="12" y="35.2" fill="#2f507b" stroke="none" font-family="Arial,sans-serif" font-size="4.85" font-weight="700">1000</text>
+      <g fill="none" stroke="#647e9e" stroke-width="2.023256" transform="translate(25.5 22.65) scale(.39)">
+        <path d="M45.4 32.2Q45.55 35.6 45.3 38.15Q45.05 40.45 42.4 41.25L32.5 43.5Q30.35 44 30 46.2Q29.75 49.15 26.8 50.4L22.6 52.4 M24 32L21.6 35.2L20.9 39.3L17.9 41.6L15.5 46.9L13.4 48.5 M35 25L33.7 30.2L33.5 33.7L32.6 37.8L34.6 34.8L37.6 32.9L39.2 30.3L41.2 30" />
+        <path d="M0 37.5L8 36.7L15 34.6L21 31.4L24 32L28 27.3L31.4 25.5L35 25L38.4 26L41.2 30L45.4 32.2L50.7 34.6L57 36L64 38.6" />
+      </g>
+      <path fill="#3d597b" transform="translate(29 0) scale(.8 1) translate(-29 0)" d="M27.2 41.7Q30.2 40.4 34.1 41.7Q35.7 39.2 37.7 39.8L39.3 40.7L37.5 41.4L36.5 43.7Q34.4 46 31.8 44.8L24.7 46.4L26.1 44.2L18.6 46.6Z" stroke="none" />
+    </g>
+  </g>
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#171717" stroke-width="2" />
+</svg>

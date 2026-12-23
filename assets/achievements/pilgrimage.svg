@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">四國遍路</title>
+  <defs>
+    <clipPath id="badge">
+      <circle cx="32" cy="32" r="29" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#badge)" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="32" cy="32" r="29" fill="#83cbf8" stroke="none" />
+    <g fill="#fffaf2" stroke-width="1.05">
+      <path transform="translate(1.2 0)" d="M9.7 19.6Q9.7 17.4 12.573 17.4Q13.608 15.1 16.48 15.1Q19.353 15.1 20.733 17.5Q24.18 17.3 25.1 19.6Z" />
+      <path d="M40.7 24.5Q41.628 22.5 44.18 22.6Q45.572 20.4 48.472 20.6Q51.024 20.7 51.952 22.6Q54.62 22.5 55.2 24.5Z" />
+    </g>
+    <path fill="#437c57" d="M-2 41.7C9 41.7 20 40.15 32 40.15C44 40.15 55 41.55 66 41.55V65H-2Z" />
+    <path fill="#ddb777" d="M28.6 46.5H35.4C36.3 50.5 41.7 54 45.3 57.5L55 65H9L18.7 57.5C22.3 54 27.7 50.5 28.6 46.5Z" />
+    <g transform="translate(32 62.5) scale(0.8) translate(-32 -62.5)" stroke-width="1.5000">
+      <path fill="#fff" d="M25.5 53H38.5L38.3 66H25.7Z" />
+      <path fill="none" d="M32 56.5V66" />
+      <path fill="#926038" d="M47.25 29.7a1.15 1.15 0 0 1 2.3 0L48.4 66H46.1Z" />
+      <path fill="#f3d2b3" d="M19.85 48.5H22.7L22.45 51.9Q22.4 53.4 21 53.5Q19.65 53.5 19.65 52Z" />
+      <path fill="#f3d2b3" d="M29.7 28.8H34.3V31.3H29.7Z" />
+      <path fill="#fff" d="M25.25 33.85Q22.65 34.75 21.5 38.45L19.25 48.55L23.25 49.2L26.5 40.3Z" />
+      <path fill="#fff" d="M37.35 32.4Q40.45 33.2 41.6 36.1L43.8 40.9L46.55 41.25L46.25 45.15L42.75 45.35Q40.95 45.35 39.65 43.15L36.8 38Z" />
+      <path fill="#f3d2b3" d="M46.15 41.45L47.25 40.65Q48.3 40.4 49.05 41.25Q50.15 41.95 49.6 43.55Q49 45.05 47.75 45.15L46 44.6Z" />
+      <path fill="#fff" d="M24.4 34.8Q26.65 31.95 30.1 30.85H33.9Q37.25 31.95 39.6 34.8L40.85 55Q32.05 57.05 23.2 55Z" />
+      <path fill="#926038" d="M26.75 32.4L29 31.15L40.05 47.75L38.25 49.05Z" />
+      <path fill="#926038" d="M37.55 47.8Q39.6 48.05 42.1 47.55L41.7 52.25Q39.65 53.25 37.6 52.55Z" />
+      <path fill="#2b2b2b" d="M26.5 23.3H37.8Q37.9 28.7 32.1 29.5Q26.5 28.9 26.5 23.3Z" />
+      <path fill="#ddb777" d="M20.3 23.6L30.8 14.9Q32 13.9 33.2 14.9L43.7 23.6Q44.4 24.3 43.4 24.7Q32 25.4 20.6 24.7Q19.6 24.3 20.3 23.6Z" />
+    </g>
+  </g>
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#111" stroke-width="2" />
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">日本百名城 10 處</title>
+  <defs>
+    <clipPath id="badge">
+      <circle cx="32" cy="32" r="29" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#badge)" stroke="#cbc3b7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#f8f5ef" stroke="none" d="M0 0H64V64H0Z" />
+    <g transform="translate(0 2)">
+      <path fill="#f8f5ef" d="M15.1 52H48.9L57 65H7Z" />
+      <path fill="#f8f5ef" d="M24.4 25.1H39V32.7H44.1V40.8H48.2V52H15.8V40.8H20.6V32.7H24.4Z" />
+      <path fill="#f8f5ef" stroke="none" d="M35.8 26H38.4V33.3H43.5V41.4H47.6V51.4H40.6V42H37.8V34H35.8Z" />
+      <g fill="#f8f5ef">
+        <path d="M21.6 25.55Q24 24.72 26.65 21.5H36.9L39 23.14Q40.7 24.64 42.35 25.18L40.65 26.8H23.15Z" />
+        <path d="M16.9 33.55Q20.74 32.82 23.9 31.45H39.4Q43.75 33.1 47.2 33.27L45.45 34.85H18.75Z" />
+        <path d="M11.5 41.45Q17.1 40.67 21.6 39.15H42.4Q46.68 40.5 52.5 41.28L50.35 42.98H13.65Z" />
+      </g>
+      <g fill="#f8f5ef" stroke-width=".6">
+        <path transform="translate(27.1 21.5) scale(1.5) translate(-27.1 -21.5)" d="M26.7 21.6Q24.8 20.7 25.6 18.9L26.5 19.9L28 19.1Q28.7 20.6 27.9 21.5Z" />
+        <path transform="translate(36.9 21.5) scale(1.5) translate(-36.9 -21.5)" d="M37.3 21.6Q39.2 20.7 38.4 18.9L37.5 19.9L36 19.1Q35.3 20.6 36.1 21.5Z" />
+      </g>
+      <path fill="#f8f5ef" d="M29.8 47H34.2V52H29.8Z" />
+    </g>
+  </g>
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#cbc3b7" stroke-width="2" />
+</svg>

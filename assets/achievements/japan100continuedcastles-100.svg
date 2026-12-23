@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">續日本百名城 100 處</title>
+  <defs>
+    <clipPath id="badge">
+      <circle cx="32" cy="32" r="29" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#badge)" stroke="#111" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#3c6662" stroke="none" d="M0 0H64V64H0Z" />
+    <path fill="#729957" d="M-2 42.8Q4.2 41.3 10.288 36.848L14 32L54 31L57.024 35.284Q61 36.35 66 39.3V65H-2Z" />
+    <g transform="translate(32 42) scale(.92) translate(-32 -42)" stroke-width="1.3">
+      <path fill="#c9c6b7" d="M29.2 29.7Q36.8 32.3 43.2 39Q48.1 42.9 42.8 46.6Q38.9 49.6 28.2 51.2Q16.3 53.1 6.5 53.1L5.4 51.2Q15.8 51.1 27.6 48.9Q37.8 47 41.1 43.8Q43 41.8 38.7 39.4Q34.7 35.6 29 33.5Z" />
+      <path fill="#a9a69b" d="M8.4 36.4L11.5 23.8Q16.7 22 21.4 24.2Q24.7 25.1 28.7 23.9L30.2 27L33.7 25.4Q43.3 22.4 50.5 21.6L54.3 20.7Q55.2 21.1 55.8 23.5L58.2 28.7L59.2 34.7Q47.9 33.6 42.8 36.3Q35.1 37.5 28.9 35.7Q23.1 34.4 17.8 36.3Q12.7 38 8.4 36.4Z" />
+      <path fill="none" stroke-width=".95" d="M21.4 24.2Q20.3 29.6 21.1 35.2M30.2 27L29 35.6M54.5 21.5Q54.4 26.9 56.1 34.1" />
+    </g>
+  </g>
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#ecc562" stroke-width="2" />
+  <text x="32" y="16" fill="#ecc562" stroke="none" font-family="Arial, sans-serif" font-weight="800" font-size="10" text-anchor="middle">100</text>
+</svg>

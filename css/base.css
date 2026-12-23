@@ -1,0 +1,28 @@
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif;
+  font-size: 14px;
+  color: #303630;
+  --line: #e1e4e0;
+  --frame-border: #d8ded4;
+  --muted: #777e77;
+  --green: #405c46;
+  --button-hover: #f1f3f0;
+  --progress-track: #eef0ec;
+  --panel-shadow: 0 1px 5px #0002;
+  --map-panel-inset: 16px;
+  --map-panel-width: min(304px, calc(100% - 2 * var(--map-panel-inset)));
+}
+* { box-sizing: border-box; }
+body { margin: 0; overflow: hidden; }
+button { cursor: pointer; border: 1px solid var(--frame-border); border-radius: 3px; background: #fff; padding: 8px 12px; }
+button:hover { background: var(--button-hover); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+main { height: 100dvh; }
+h1 { font-size: 14px; font-weight: 600; margin: 0; }
+h2 { font-size: 12px; margin: 0; font-weight: 600; }
+h3 { font-size: 14px; margin: 22px 0 16px; }
+.text-button { border: 0; padding: 0; color: var(--muted); font-size: 12px; }
+.dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+.filter-heading { margin-top: 22px; }
+.muted { color: var(--muted); font-size: 11px; }
+.marker-preview { pointer-events: none; }

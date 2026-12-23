@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">韓國百名山 50 處</title>
+  <defs>
+    <clipPath id="badge">
+      <circle cx="32" cy="32" r="29" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#badge)" stroke="#111" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#ddd2f2" stroke="none" d="M0 0H64V64H0Z" />
+    <path fill="#505478" stroke="none" d="M0 43Q6.8 39.9 13 35.6Q18.9 31.4 24 27.5Q29 25.4 34 25.2Q39.5 25 43.2 28.6Q48.7 33.2 53.4 36.4Q58.3 39.8 64 41.8V65H0Z" />
+    <path fill="#fff" stroke="none" d="M13 35.6Q18.9 31.4 24 27.5Q29 25.4 34 25.2Q39.5 25 43.2 28.6Q48.7 33.2 53.4 36.4C51.1 37.1 50 39.2 47.8 38.7C45.8 38.3 45.1 36.9 42.8 37.8C40.8 38.7 39.3 41.2 36.5 40.7C34.1 40.4 32.3 38.5 30 39.2C27.9 39.6 26.9 41 24.6 40.6C22.8 40.3 21.9 38.5 20.2 38.2C18.8 38 17.6 39 15.9 37.8C14.8 37 14.5 36.3 13 35.6Z" />
+    <path fill="#a99bc8" d="M25.8 30.2C26.1 28.8 29.5 27.8 33.1 27.8C36.7 27.8 40 29 40.4 30.4C40.7 31.9 37 33.1 33.7 33.2C30.2 33.3 25.5 32.1 25.8 30.2Z" />
+    <path fill="none" d="M0 43Q6.8 39.9 13 35.6Q18.9 31.4 24 27.5Q29 25.4 34 25.2Q39.5 25 43.2 28.6Q48.7 33.2 53.4 36.4Q58.3 39.8 64 41.8M53.4 36.4C51.1 37.1 50 39.2 47.8 38.7C45.8 38.3 45.1 36.9 42.8 37.8C40.8 38.7 39.3 41.2 36.5 40.7C34.1 40.4 32.3 38.5 30 39.2C27.9 39.6 26.9 41 24.6 40.6C22.8 40.3 21.9 38.5 20.2 38.2C18.8 38 17.6 39 15.9 37.8C14.8 37 14.5 36.3 13 35.6" />
+  </g>
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#d69470" stroke-width="2" />
+  <text x="32" y="16" fill="#d69470" stroke="none" font-family="Arial, sans-serif" font-weight="800" font-size="10" text-anchor="middle">50</text>
+</svg>

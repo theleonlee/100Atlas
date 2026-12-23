@@ -1,0 +1,90 @@
+:root {
+  --map-toolbar-top: 70px;
+  --map-toolbar-height: 36px;
+  --map-bottom-inset: 24px;
+}
+.map-wrap { position: absolute; inset: 0; z-index: 0; }
+#map { height: 100%; background: #e7ece8; }
+/* 搜尋下方為精簡工具列。 */
+header { position: fixed; top: var(--map-panel-inset); left: var(--map-panel-inset); width: var(--map-panel-width); height: 46px; z-index: 900; background: white; border: 1px solid var(--frame-border); border-radius: 3px; box-shadow: var(--panel-shadow); }
+.search { position: relative; width: 100%; height: 100%; }
+.search input { height: 100%; background: transparent; border: 0; border-radius: 3px; padding: 0 36px 0 42px; font-size: 14px; }
+.search input::-webkit-search-cancel-button { display: none; }
+.search-icon { position: absolute; left: 14px; top: 13px; width: 18px; height: 18px; color: #727972; pointer-events: none; }
+#clear-search { position: absolute; top: 5px; right: 3px; width: 32px; height: 34px; padding: 0; border: 0; color: #818781; font-size: 20px; background: transparent; }
+.floating-tools { position: fixed; left: var(--map-panel-inset); top: var(--map-toolbar-top); height: var(--map-toolbar-height); z-index: 900; display: flex; overflow: hidden; background: white; border: 1px solid var(--frame-border); border-radius: 3px; box-shadow: var(--panel-shadow); }
+.floating-tools button { display: flex; align-items: center; font-size: 13px; padding: 0 17px; border: 0; border-left: 1px solid #e1e4df; border-radius: 0; background: white; }
+.floating-tools button:first-child { border-left: 0; }
+.floating-tools button:is(:hover, :active) { background: var(--button-hover); }
+.floating-tools button[aria-expanded=true] { background: #edf1ea; color: #304e36; }
+#map-progress:not([hidden]) {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 450;
+  display: grid;
+  gap: 5px;
+  width: clamp(54px, 13vw, 96px);
+  pointer-events: none;
+}
+.map-progress-track { height: 4px; overflow: hidden; border-radius: 999px; background: var(--progress-track); }
+.map-progress-track .fill { height: 100%; border-radius: inherit; }
+@media (max-width: 700px) {
+  #map-progress:not([hidden]) {
+    top: var(--map-toolbar-top);
+    right: 12px;
+    min-height: var(--map-toolbar-height);
+    align-content: center;
+  }
+}
+footer { display: flex; align-items: center; gap: 7px; position: fixed; bottom: var(--map-bottom-inset); left: 50%; transform: translateX(-50%); padding: 0 10px; color: #3b5143; font-size: 11px; letter-spacing: 1px; z-index: 1000; }
+.map-tools { position: absolute; bottom: var(--map-bottom-inset); right: 16px; z-index: 450; display: flex; flex-direction: column; background: white; border: 1px solid var(--frame-border); border-radius: 3px; overflow: hidden; box-shadow: var(--panel-shadow); }
+.map-tools button { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 0; border-bottom: 1px solid #e1e4df; background: white; font-size: 22px; line-height: 1; }
+.map-tools button:hover { background: var(--button-hover); }
+.map-tools button:last-child { border-bottom: 0; }
+.map-tools svg { width: 20px; height: 20px; }
+.map-legend { position: absolute; left: 16px; bottom: 24px; z-index: 450; display: flex; align-items: center; gap: 5px; background: #ffffffe6; border: 1px solid var(--frame-border); border-radius: 3px; padding: 6px 9px; font-size: 10px; }
+.key-dot { display: inline-block; width: 6px; height: 6px; border-radius: 50%; margin-left: 6px; }
+.key-dot:first-child { margin-left: 0; }
+.pink { background: #ee4266; }
+.faded { background: #b2c1aa; }
+.solid { background: #558b2f; }
+#notice { position: absolute; bottom: 68px; left: 50%; transform: translateX(-50%); z-index: 600; background: white; border: 1px solid var(--frame-border); padding: 10px 14px; font-size: 12px; max-width: 90%; }
+#notice:empty { display: none; }
+.leaflet-control-zoom { border: 1px solid var(--frame-border)!important; border-radius: 3px!important; box-shadow: var(--panel-shadow)!important; }
+.leaflet-control-attribution { font-size: 9px!important; }
+.leaflet-popup-content-wrapper { border-radius: 3px; }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { box-shadow: var(--panel-shadow); }
+.leaflet-popup-content { font-family: inherit; min-width: 150px; margin: 14px; }
+.leaflet-popup-content b { font-size: 15px; font-weight: 600; }
+.popup-meta { font-size: 11px; color: var(--muted); margin: 7px 0 12px; }
+.popup-more { font-size: 12px; width: 100%; padding: 7px 10px; }
+/* 暫時保留於預覽版，方便同一視角比較背景。 */
+.leaflet-maplibre-gl { pointer-events: none; }
+/* Names are light map annotations, with no tooltip box obscuring the basemap. */
+.atlas-marker-label { background: transparent; border: 0; box-shadow: none; padding: 0; color: #5f6368; font-family: Arial, "Noto Sans TC", sans-serif; font-size: 11px; font-weight: 400; text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff, 0 0 3px #fff; pointer-events: none; }
+.atlas-marker-label::before { display: none; }
+footer svg { width: 19px; height: 19px; flex-shrink: 0; }
+footer b { font-weight: 750; margin-right: 2px; }
+.marker-preview .popup-meta { margin-bottom: 0; }
+footer { text-shadow: 0 1px 2px #fff, 0 0 4px #fff; }
+
+/* 主地標自身投影，不建立第二個地標，因此不會重複群聚。 */
+.atlas-marker { filter: drop-shadow(0 2px 2px rgba(0,0,0,.3)); }
+.atlas-cluster { background: transparent; border: 0; }
+.atlas-cluster > span { display: block; border: 2px solid white; border-radius: 50%; box-shadow: 0 2px 4px #0003; }
+.atlas-cluster:focus-visible { outline: 2px solid #304e36; outline-offset: 2px; }
+
+.atlas-marker { background: transparent; border: 0; }
+.atlas-marker-dot { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); border: 1.5px solid white; border-radius: 50%; pointer-events: none; transition: width .12s ease, height .12s ease; }
+
+/* The zoom overlay owns marker motion until the destination tree is ready. */
+.atlas-cluster-moving .leaflet-marker-pane .atlas-marker,
+.atlas-cluster-moving .leaflet-marker-pane .atlas-cluster,
+.atlas-cluster-moving .leaflet-tooltip-pane { visibility: hidden; }
+.atlas-cluster-motion { position: absolute; inset: 0; z-index: 650; pointer-events: none; overflow: hidden; }
+.atlas-motion-sprite { position: absolute; top: 0; left: 0; pointer-events: none; }
+
+/* Keep the basemap transition aligned with the marker motion. */
+#map.leaflet-zoom-anim .leaflet-zoom-animated,
+#map .leaflet-zoom-anim .leaflet-zoom-animated { transition-duration: var(--atlas-zoom-duration, 300ms); }

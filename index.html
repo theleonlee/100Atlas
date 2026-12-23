@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="description" content="在地圖上探索臺灣、日本與韓國地標，搜尋、篩選並記錄造訪日期與筆記。"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100ATLAS｜地標探索與造訪紀錄</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="100ATLAS">
+<meta property="og:title" content="100ATLAS｜地標探索與造訪紀錄">
+<meta property="og:description" content="探索臺灣、日本與韓國八個系列的 729 筆地標，記錄造訪日期、備註與完成進度。">
+<meta property="og:url" content="https://theleonlee.github.io/100Atlas/">
+<meta property="og:image" content="https://theleonlee.github.io/100Atlas/docs/screenshots/review-japan-three-20261126.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="100ATLAS 地圖顯示臺灣、日本與韓國的地標群聚">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/vendor/leaflet.css">
+<link rel="stylesheet" href="assets/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="assets/vendor/MarkerCluster.css">
+<link rel="stylesheet" href="css/style.css?v=reset-dialog-2">
+</head>
+<body>
+<header aria-label="地圖搜尋"><div class="search"><svg class="search-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><label class="sr-only" for="search">搜尋地標</label><input id="search" type="search" placeholder="搜尋地標" autocomplete="off"><button id="clear-search" aria-label="清除搜尋">×</button></div></header>
+<nav class="floating-tools" aria-label="地圖工具"><button id="toggle-filters" aria-expanded="false">篩選</button><button id="toggle-list" aria-expanded="false">清單</button><button id="overview">進度</button></nav>
+<div id="map-progress" aria-label="已勾選系列的完成進度" role="group" hidden></div>
+<footer aria-label="100ATLAS"><svg aria-hidden="true" viewBox="0 0 24 24">
+  <symbol id="atlas-compass" viewBox="0 0 24 24" fill="none">
+    <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.3"/>
+    <path d="m12 5 3 10-3-2-3 2Z" fill="currentColor"/>
+    <path d="M12 1v3m0 16v3M1 12h3m16 0h3" stroke="currentColor"/>
+  </symbol>
+  <use href="#atlas-compass"/>
+</svg><span><b>100</b>ATLAS</span></footer>
+
+<main>
+<aside id="sidebar" aria-label="地標探索">
+<div class="sidebar-heading">
+  <h1><span id="panel-title">探索地標</span> <span id="count">載入中</span></h1>
+  <div><button id="reset" class="text-button">重設</button><button id="close-sidebar" aria-label="關閉探索面板">×</button></div>
+</div>
+<section class="filters"><h2>探索主題</h2><div id="series"></div><div class="filter-heading"><h2>紀錄狀態</h2></div><div id="statuses" class="segments" role="group" aria-label="紀錄狀態"><button data-status="all" aria-pressed="true">全部</button><button data-status="incomplete" aria-pressed="false">未完成</button><button data-status="interested" aria-pressed="false">有興趣</button><button data-status="complete" aria-pressed="false">已完成</button></div></section>
+<div id="results" class="results" aria-label="地標清單"></div>
+</aside>
+<section class="map-wrap" aria-label="互動地圖"><div id="map"></div><div class="map-tools" role="group" aria-label="地圖視野"><button id="fit" aria-label="顯示全部結果" title="顯示全部結果"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></button><button id="zoom-in" aria-label="放大" title="放大">+</button><button id="zoom-out" aria-label="縮小" title="縮小">−</button></div><div class="map-legend"><span class="key-dot pink"></span> 有興趣 <span class="key-dot faded"></span> 未完成 <span class="key-dot solid"></span> 已完成</div><div id="notice" role="status" aria-live="polite"></div></section>
+<aside id="detail" hidden aria-label="地標資料"><div class="detail-top"><button id="close-detail" aria-label="關閉詳細資訊">×</button></div><div class="detail-body"><div id="detail-series" class="eyebrow"></div><h2 id="detail-name"></h2><p id="detail-en" class="english"></p><div id="metadata" class="metadata"></div><details id="detail-sources" hidden><summary>資料來源</summary><ul id="detail-source-links"></ul></details><hr><h3>我的紀錄</h3><form id="record-form"><fieldset id="record-fields"><label>狀態<select id="record-status"><option value="incomplete">未完成</option><option value="interested">有興趣</option><option value="complete">已完成</option></select></label><label>造訪日期<input id="record-date" type="date"></label><label>備註<textarea id="record-note" rows="5" placeholder="記下路線、交通或當天的回憶"></textarea></label><p id="save-message" role="status"></p><button class="primary" type="submit">儲存紀錄</button></fieldset></form><p id="record-storage-hint" class="detail-hint">紀錄儲存於此瀏覽器。</p></div></aside>
+</main>
+<div id="achievement-notice" hidden>
+  <span id="achievement-notice-text" role="status"></span>
+  <button id="achievement-notice-open" type="button">查看成就</button>
+  <button id="achievement-notice-close" type="button" aria-label="關閉成就通知">×</button>
+</div>
+<dialog id="progress-dialog" aria-labelledby="progress-heading">
+  <div class="dialog-heading">
+    <h2 id="progress-heading">進度</h2>
+    <button id="close-progress" aria-label="關閉進度">×</button>
+  </div>
+  <div class="segments progress-tabs" role="tablist" aria-label="進度">
+    <button id="progress-tab" type="button" role="tab" aria-controls="progress-panel" aria-selected="true">完成進度</button>
+    <button id="achievement-tab" type="button" role="tab" aria-controls="achievement-panel" aria-selected="false" tabindex="-1">成就</button>
+  </div>
+  <div id="progress-content">
+    <section id="progress-panel" role="tabpanel" aria-labelledby="progress-tab" tabindex="0">
+      <section class="series-progress" aria-labelledby="series-progress-heading">
+        <h3 id="series-progress-heading">各系列完成進度</h3>
+        <p id="progress-total"></p>
+        <div id="progress"></div>
+      </section>
+      <section class="account-section" aria-labelledby="account-heading">
+        <h3 id="account-heading">帳號與同步</h3>
+        <p id="account-identity"></p>
+        <p id="account-status" role="status">帳號同步尚未設定。</p>
+        <div class="account-actions">
+          <button id="account-sign-in" type="button" disabled>使用 Google 登入</button>
+          <button id="account-sign-out" type="button" hidden>登出</button>
+          <button id="account-retry" type="button" hidden>重新連線</button>
+        </div>
+      </section>
+      <div class="progress-reset">
+        <button type="button" id="open-progress-reset" disabled>重置進度</button>
+      </div>
+    </section>
+    <section id="achievement-panel" role="tabpanel" aria-labelledby="achievement-tab" tabindex="0" hidden>
+      <div id="achievement-book"></div>
+      <div id="achievement-detail" hidden></div>
+    </section>
+  </div>
+  <span class="progress-brand">
+    <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#atlas-compass"/></svg>
+    <span><b>100</b>ATLAS</span>
+  </span>
+</dialog>
+<dialog id="progress-reset-dialog" aria-labelledby="progress-reset-heading" aria-describedby="progress-reset-summary progress-reset-warning">
+  <h2 id="progress-reset-heading">重置進度</h2>
+  <p id="progress-reset-summary">確定清除此瀏覽器的所有造訪紀錄？</p>
+  <p id="progress-reset-warning">此操作無法復原。</p>
+  <p id="progress-reset-error" role="alert"></p>
+  <div class="progress-reset-actions">
+    <button id="cancel-progress-reset" type="button" autofocus>取消</button>
+    <button id="confirm-progress-reset" type="button">確認重置</button>
+  </div>
+</dialog>
+<script src="assets/vendor/leaflet.js?v=1.9.4-local-2"></script>
+<script src="assets/vendor/maplibre-gl.js"></script>
+<script src="assets/vendor/opencc-cn2t.js"></script>
+<script src="js/basemap-language.js?v=release-1"></script>
+<script src="assets/vendor/leaflet-maplibre-gl.js?v=zoom-out-1"></script>
+<script src="assets/vendor/leaflet.markercluster.js"></script>
+<script src="js/config.js?v=english-names-1"></script>
+<script src="js/names.js?v=alias-display-1"></script>
+<script src="js/state.js?v=release-1"></script>
+<script src="js/storage.js?v=progress-reset-2"></script>
+<script src="js/labels.js?v=release-1"></script>
+<script src="js/map.js?v=progress-reset-view-1"></script>
+<script src="js/marker.js?v=region-boundaries-1"></script>
+<script src="js/layers.js?v=okinawa-overview-1"></script>
+<script src="js/sidebar.js?v=english-names-1"></script>
+<script src="js/achievements.js?v=hidden-order-1"></script>
+<script src="js/achievement-book.js?v=hidden-order-14"></script>
+<script src="js/progress.js?v=reset-dialog-2"></script>
+<script src="js/filters.js?v=progress-reset-view-1"></script>
+<script src="js/account-config.js?v=worker-sync-2"></script>
+<script src="js/firebase-records.js?v=account-reset-2"></script>
+<script src="js/account.js?v=account-status-1"></script>
+<script src="js/main.js?v=account-sync-1"></script>
+</body></html>

@@ -1,0 +1,217 @@
+#progress-dialog {
+  --progress-padding: clamp(16px, 5vw, 24px);
+  width: 540px;
+  height: min(650px, calc(100dvh - 32px));
+  border: 0;
+  padding: var(--progress-padding) var(--progress-padding) calc(var(--progress-padding) - 6px);
+  overflow: hidden;
+}
+
+#progress-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.progress-brand {
+  display: flex;
+  align-self: center;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 4px;
+  margin-top: 8px;
+  color: #3b5143;
+  font-size: 10px;
+  letter-spacing: .8px;
+  white-space: nowrap;
+}
+
+.progress-brand svg { width: 13px; height: 13px; }
+.progress-brand b { font-weight: 750; margin-right: 2px; }
+
+#progress-content {
+  flex: 1;
+  min-height: 0;
+  padding-top: 4px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+
+.account-section { margin-top: 24px; }
+#account-heading { margin-top: 0; }
+#account-identity { font-weight: 600; overflow-wrap: anywhere; }
+#account-identity:empty { display: none; }
+#account-status,
+#progress-total { color: #586557; font-size: 12px; line-height: 1.6; }
+#account-status:empty { margin: 0; }
+.account-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+#progress-dialog button:not([role="tab"]) { border: 0; }
+.stamp-back { background: var(--button-hover); }
+.stamp-back:hover { background: #e7ede7; }
+
+#progress-dialog :is(.account-actions button, #open-progress-reset) {
+  min-height: 32px;
+  padding: 7px 12px;
+  border: 1px solid var(--frame-border);
+  border-radius: 3px;
+  background: #fff;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+#progress-dialog :is(.account-actions button, #open-progress-reset):enabled:is(:hover, :active) {
+  background: var(--button-hover);
+}
+
+#series-progress-heading { margin-top: 4px; }
+#progress-total { margin: 0 0 14px; }
+#progress { display: grid; gap: 12px; }
+.progress-row-label { display: flex; justify-content: space-between; gap: 12px; font-size: 12px; }
+.progress-row-label span:last-child { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.series-progress-track { height: 4px; overflow: hidden; border-radius: 999px; background: var(--progress-track); margin-top: 6px; }
+.series-progress-track .fill { height: 100%; border-radius: inherit; }
+.progress-reset { margin-top: 22px; }
+
+.progress-reset-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#progress-reset-heading { margin: 0; font-size: 16px; }
+#progress-reset-summary { line-height: 1.6; margin-bottom: 6px; }
+#progress-reset-warning { margin: 0 0 16px; color: #a1372e; }
+#open-progress-reset:not(:disabled),
+#progress-reset-error { color: #a1372e; }
+#confirm-progress-reset:not(:disabled) {
+  background: #a1372e;
+  border-color: #a1372e;
+  color: #fff;
+}
+#confirm-progress-reset:not(:disabled):hover { background: #822b24; }
+#progress-reset-error:empty { display: none; }
+
+.progress-tabs {
+  flex-shrink: 0;
+  margin: 16px 0 0;
+}
+
+.progress-tabs button {
+  min-height: 44px;
+  font-size: inherit;
+  font-weight: 600;
+}
+
+.progress-tabs [aria-selected="true"] { font-weight: 700; }
+
+#achievement-panel {
+  margin-top: 16px;
+}
+
+.achievement-count {
+  margin: 0 0 12px;
+  color: #493d30;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+#achievement-book h3 {
+  margin-top: 18px;
+  color: #493d30;
+}
+
+.stamp-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(4px, 1.5vw, 10px);
+}
+
+.hidden-stamps {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.stamp-button {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 3px;
+  min-width: 0;
+  padding: 5px 2px 7px;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: #443a31;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.stamp-button.stamp-locked { color: #786f63; }
+
+.stamp-button:hover {
+  background: var(--button-hover);
+}
+
+.stamp-slot {
+  justify-self: center;
+  align-self: start;
+  width: min(100%, 66px);
+  aspect-ratio: 1;
+  background: #f3efe8;
+  border-radius: 50%;
+}
+
+.stamp-image {
+  display: block;
+  width: min(100%, 72px);
+  height: auto;
+  aspect-ratio: 1;
+}
+
+.stamp-back {
+  display: block;
+  margin-bottom: 14px;
+  color: var(--green);
+  font: inherit;
+}
+
+#achievement-detail h3 { margin-top: 8px; }
+#achievement-detail p { line-height: 1.6; }
+.achievement-detail-progress { font-weight: 650; }
+.stamp-place-list { padding-inline-start: 1.5em; line-height: 1.7; }
+
+#achievement-notice:not([hidden]) {
+  position: fixed;
+  z-index: 1400;
+  right: 16px;
+  bottom: calc(52px + env(safe-area-inset-bottom));
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  max-width: calc(100% - 32px);
+  padding: 6px 9px 6px 12px;
+  border-radius: 999px;
+  background: #303439d9;
+  color: white;
+  font-size: 12px;
+}
+
+#achievement-notice button {
+  flex-shrink: 0;
+  padding: 5px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+}
+#achievement-notice button:hover { background: #ffffff24; }
+#achievement-notice-open { text-decoration: underline; text-underline-offset: 2px; }
+#achievement-notice button:focus-visible { outline-color: white; }
+
+@media (max-width: 470px) {
+  .hidden-stamps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
